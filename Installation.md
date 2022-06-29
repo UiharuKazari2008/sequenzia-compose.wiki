@@ -353,7 +353,7 @@ Upload some files and images to your server to ensure that there the FileWorker 
 5. Framework uploads the files to Discord and saves metadata to the database
 6. Files can then be accessed via Discord or Sequenzia
 
-### Login to Sequenzia
+## Login to Sequenzia
 <img width="1059" src="https://user-images.githubusercontent.com/15165770/176505535-0face370-64d6-4adc-b230-75bd129b9b0e.png" >
 
 * In a browser go to [http://localhost:3000](http://localhost:3000)
@@ -382,3 +382,4 @@ Upload some files and images to your server to ensure that there the FileWorker 
 * Choose a location, like Tripcode
 * Browser for a files and click Upload
 * Now click `Gallery` or `Files` depending on if you uploaded a image or file
+
