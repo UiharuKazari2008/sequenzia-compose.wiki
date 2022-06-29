@@ -78,4 +78,5 @@ These permissions should be set for any parent/channel, Best practice is to set 
   - This only needs to be done in AuthWare servers. There is no need to configure storage servers
 2. Open `discord_permissons` table from the [admin console](http://127.0.0.1:6080)
 3. Set a name for the permission
-4. Set the role for the channels in `kanmi_channels`
+4. Commit
+5. Set the role for the channels in `kanmi_channels`
