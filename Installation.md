@@ -1,0 +1,379 @@
+![sequenzia-logo-orange](https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png)
+
+# Prerequisites
+- Docker
+- Docker Compose
+- 4 Cores
+- 4 GB RAM MINIMUM
+  - This is a heavy system with everything on a single host
+- About an hour of your time
+- **Make sure your Discord client is in Developer Mode to be able to Copy IDs: User Settings > Advanced > Developer Mode**<br/>
+
+# Setup a new Discord Server
+This will guide you on how to create a new server based on the included template<br/>
+Suggestion: Create a new discord account that will be the owner of the Bots and Storage Servers<br/>
+* This keeps them out of your server list
+* Prevents data loss in the event someone could gains access to your account
+* There is a built in Elevation commands in AuthWare to get permissions when you need it
+
+## Create the data storage server(s)
+Now create your first data storage server, This is where the actual data will be stored. You can create additional servers later for organization.<br/>
+<details>
+  <summary>Important Notes</summary>
+
+## Important Notes
+
+- Data Storage servers should be separate from end users for privacy and security reason
+    - Community members and administrators that are not actual sequenzia server administrators should NEVER have access to data storage servers.
+    - There is very little administration that can be done outside of Sequenzia due to the sheer amount of data that can add up and become burred into the channels.
+- There should always be a "Home Server" that all logging and commands will occur in, this first server should be it
+- Users that will login and access Sequenzia will be in a separate "AuthWare Enabled" server.
+    - You do not have to but if you want to add other users its easier to just add roles in a existing community
+    - To start your first servers will have AuthWare enabled, please disable it after you have setup AuthWare on a server.
+
+**It is not suggested that you use an existing server if this is your first time and are new to the structure of JuneFS. You can later add an exiting server by manually setting the records in the database. (Not newby stuff)**<br/>
+
+</details>
+
+### Create a new Discord server based on [this Server Template](https://discord.new/24abfE2KTdd9)<br/>
+
+<img src="https://user-images.githubusercontent.com/15165770/176483798-c8c5d2d3-d0ac-4919-8bd7-852e3eb21087.png" width="1024" />
+
+1. Add a image to your server, _If you want to use the default there is one provided in `/assets/seq.png` and `/assets/datastore.png`_
+2. Set a name for your server
+3. Give your the following permissions for the server
+
+<img src="https://user-images.githubusercontent.com/15165770/176481869-ec32edfa-9560-41b8-af0b-e21b65199d95.png" width="256" />
+
+**Once done, DO NOT change anything until you have completed the initialization.**
+
+<details>
+  <summary>Roles</summary>
+
+## System Roles
+These roles must be there and should not be removed for any reason
+
+* 🔐 Security Engine
+  - Used by the AuthWare bot and should only contain the authentication framework
+* ⚡ System Engine
+  - Used by the System Framework bot and should only contain the system framework
+* 🔓 Admin Mode
+  - Used by AuthWare, this is assigned to you when you run `auth sudo` command to elevate and is removed by `auth sudo exit`
+  - The point is to hide and restrict channels that contain data when your not running as a admin
+  - You can setup 2FA with `auth 2fa setup` and then use `auth sudo 00000` to elevate (00000 being the code provided by your app)
+* 🧰 Server Manager
+  - This is assigned to any administrator of the system
+  - This enabled you to send commands and elevate your account
+* 🔍 Content Manager
+  - This is assigned to members that should be able to moderate content
+* 🔑 Sequenzia Access
+  - This is assigned to members that should be allowed to login to sequenzia
+  - Just giving someone read roles does not allow login
+
+## Special Roles
+These are reserved roles and are not required but are still used
+
+* 📀 Data Reader
+  - This is a "read-only" permission that can be used by other bots that only need to read the contents of the server
+* 🧱 Modules
+  - This is a "read and write" permission that can be used for other bots, by default it only allows access to the console and such but you can assign it to channels as needed
+
+## Names Roles
+Used to assign virtual persimmons to groups of channels in Sequenzia, See later in the guide. You should follow this system when creating new roles.
+* 🎫 _Name_
+  - Read
+* 📥 _Name_
+  - Write
+* 🔨 _Name_
+  - Manage
+
+## Permissions
+These permissions should be set for any parent/channel, Best practice is to set up parents so children do the correct permissions
+
+### System Engine
+#### General
+* View Channels
+* Manage Channels
+#### Membership 
+* Send Messages
+* Send Messages in Threads
+* Create Public/Private Threads
+* Embed Links
+* Attach Files
+* Add Reactions
+* Manage Messages
+* Manage Threads
+* Read Message History
+#### Voice
+* Connect
+* Speak
+
+### Admin Mode
+#### General
+* View Channels
+* Manage Channels
+#### Membership 
+* Add Reactions
+* Manage Messages
+* Manage Threads
+* Read Message History
+
+### Data Reader
+#### General
+* View Channels
+#### Membership
+* Read Message History
+#### Voice
+* Connect
+
+</details>
+
+## Create the AuthWare application
+<details>
+  <summary>Important Notes</summary>
+
+## Important Notes
+* You can add this bot to any any existing server as long as you create the required roles
+* New servers must be registered with the database manually
+* Each AuthWare Server should each have similar Roles like bellow
+    * Framework - Bot Role that contains the AuthWare and Sequenzia Bots
+    * Admin Mode - Elevated User Status for Administration Tasks (For Elevation Feature) - Required for Data Storage Servers
+    * Manager - Elevate to Administrator Mode, and other admin functions - Required for Data Storage Servers
+    * Access - Allowed to Login - REQUIRED
+        * The named permissions that you would like to assign
+        * "Some Permission" Read - Read/View a group of channels
+        * "Some Permission" Write - Upload to a group of channels
+        * "Some Permission" Manage - Move/Delete from a group of channels
+    * The bot must have permissions above the administrator mode in order to elevation
+        * If you do not want the security of elevation then "Admin Mode" but Manager Role is still required
+</details>
+
+
+<details>
+  <summary>Setup an existing Discord Server for Authentication</summary>
+
+You will want to enable a server that contains members to be AuthWare enabled, this will provision users with server specific authentication with the appropriate roles to access Sequenzia and its contents. If a user is a member of multiple servers, the server priority number is used to know what user data and profile is used. User banners are only used from the server profile, this is a issue with discord's API its self.
+
+## System Roles
+These roles must be there and should not be removed for any reason, The names should match during the installation time and can be changed AFTER you have added and checked that its working
+
+* 🔐 Security Engine
+  - Used by the AuthWare bot and should only contain the authentication framework
+* 🔓 Admin Mode
+  - Used by AuthWare, this is assigned to you when you run `auth sudo` command to elevate and is removed by `auth sudo exit`
+  - If you use this then you want to keep your account as a normal user of the server with the manager role so that it can enable and disable as needed
+* 🧰 Server Manager
+  - This is assigned to any administrator of the system
+  - This enabled you to send commands and elevate your account
+* 🔍 Content Manager
+  - This is assigned to members that should be able to moderate content
+* 🔑 Sequenzia Access
+  - This is assigned to members that should be allowed to login to sequenzia
+  - Just giving someone read roles does not allow login
+
+## Names Roles
+Used to assign virtual persimmons to groups of channels in Sequenzia. You should follow this system when creating new roles.
+* 🎫 _Name_
+  - Read
+* 📥 _Name_
+  - Write
+* 🔨 _Name_
+  - Manage
+
+## Role Permissions
+These permissions should be set for the bot
+
+### Security Engine
+* This should be the highest role in the server
+#### General
+* Manage Roles
+
+</details>
+
+### [Create the Discord Application](https://ptb.discord.com/developers/applications) for AuthWare
+* Click New Application
+    * Set a name, Users will see this when they login
+    * Set a image, You can use the /assets/authware.png image for the application
+    * Set a description
+        * Example: Sequenzia-compatible Single Sign-on Authentication Interface
+        * Anything you put here IS PUBLIC and is show in the applications section of a users account
+<details>
+  <summary>Example Image</summary>
+<img src="https://user-images.githubusercontent.com/15165770/176492540-2438fbe2-e63f-4b3d-9f79-98eb6302b571.png" width="800" />
+</details>
+
+* Go to OAuth2
+    * Copy the Client ID and Click `Reset Secret` and Copy the Client Secret to a notepad   
+    * Add Redirect
+      - http://localhost:3000/discord/callback
+      - For external access, you will need to read the section at the end of the readme
+<details>
+  <summary>Example Image</summary>
+<img src="https://user-images.githubusercontent.com/15165770/176492929-9b20b1f4-54cd-4cc4-a5a6-9f9ada0e623b.png" width="800" />
+</details>
+
+* Go to Bot
+    * Add Bot
+    * Click `Reset Token` and Copy Token to a notepad
+    * Disable Public Bot
+    * <b>Enable both `Privileged Gateway Intents`</b>
+        * You are responsible for getting you instance of the Bot verified if you are installing this on more then 100 servers
+<details>
+  <summary>Example Image</summary>
+<img src="https://user-images.githubusercontent.com/15165770/176493309-6cc34956-d304-4423-a49f-eee413182fad.png" width="800" />
+</details>
+
+* Add the Bot to your Community Servers and Data Server
+    * Open a new tab and add the bot to your new data storage server: `https://discord.com/oauth2/authorize?client_id=123456789012345678&scope=bot+applications.commands`<br/>
+      - Replace `123456789012345678` with your Application ID<br/>
+    * Once Added to the Server add the bot to the "Security Engine" Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
+<details>
+  <summary>Example Image</summary>
+<img src="https://user-images.githubusercontent.com/15165770/176493671-18fe511d-2e7f-4d12-ae12-afa5199150e8.png" width="800" /><br/>
+<img src="https://user-images.githubusercontent.com/15165770/176493790-2bc6b6da-5ecd-43a7-86f5-4eded6e20609.png" width="256" />
+</details>
+
+## Create the Framework application
+<details>
+  <summary>Important Notes</summary>
+
+## Important Notes
+* Do not add this to any community servers, The Framework bot should only be installed in storage servers
+* It's important that you secure your account and access to the bot token.
+
+</details>
+
+### [Create the Discord Application](https://ptb.discord.com/developers/applications) for Framework
+* Click New Application
+    * Set a name, Users will see this when they login
+    * Set a image, You can use the /assets/system.png image for the application
+    * Set a description
+* Go to Bot
+    * Add Bot
+    * Click `Reset Token` and Copy Token to a notepad
+    * Disable Public Bot
+    * <b>Enable both `Privileged Gateway Intents` and `Message Content Intent`</b>
+        * You are responsible for getting you instance of the Bot verified if you are installing this on more then 100 servers
+<details>
+  <summary>Example Image</summary>
+<img src="https://user-images.githubusercontent.com/15165770/176495995-296bcb7f-8cb1-4350-88d8-eed7ae8ace0d.png" width="800" />
+</details>
+
+* Add the Bot to your Community Servers and Data Server
+    * Open a new tab and add the bot to your new data storage server: `https://discord.com/oauth2/authorize?client_id=123456789012345678&scope=bot+applications.commands`<br/>
+      - Replace `123456789012345678` with your Application ID<br/>
+    * Once Added to the Server add the bot to the "System Engine" Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
+<details>
+  <summary>Example Image</summary>
+<img src="https://user-images.githubusercontent.com/15165770/176496282-4b65898b-d173-4942-be72-e9f74e4c304a.png" width="256" />
+</details>
+
+# Create Setup Configuration File
+Create the user-config.json file in /common/config/
+```json
+{
+  "Discord_Key": "The framework bots token",
+  "Authware_Key": "The authware bots token",
+  "DiscordHomeGuild": "The new discord server ID",
+  "discord_id": "The authware bot's OAuth client ID",
+  "discord_secret": "The authware bot's OAuth client secret",
+  "discord_redirect_base": "http://127.0.0.1:3000",
+  "cookie_secret": "DockerKanmi@CHANGETHISDAMNSECRET",
+  "enable_impersonation": true,
+  "use_secure_cookie": false
+}
+```
+<b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b>
+
+# Build and Initialize
+## Build the base image
+```shell
+docker build --no-cache -t acr/across-kanmi:latest ./base
+```
+The base image will take a while to build! (even on a i9 this still takes a while to build the dependencies)
+
+## Initialize the server
+Edit the `docker-compose-setup.yaml` file
+- SETUP_TYPE should be set to `storage`
+- SETUP_SERVERID should be your servers ID
+```yaml
+kanni-authware:
+    environment:
+      SETUP_TYPE: storage
+      SETUP_SERVERID: 991507209546633236
+```
+
+Now run the setup compose and wait for AuthWare to show that it has booted correctly
+```shell
+docker compose -f docker-compose-setup.yaml up
+```
+**Once you have successfully setup the server, NEVER run the storage setup agist an existing server. All data in the database for that server will be removed**<br/>
+
+<img width="1059" alt="Screen Shot 2022-06-29 at 13 39 35" src="https://user-images.githubusercontent.com/15165770/176501009-51f65fa1-d811-45b4-9914-9a550452e280.png">
+<img width="1059" alt="Screen Shot 2022-06-29 at 13 40 40" src="https://user-images.githubusercontent.com/15165770/176501165-1ea005c2-ec11-4076-a611-90ce4e30b54f.png"><br/>
+
+^ You should see `[Discord] Connected successfully to Discord!` and the account should match
+
+Once you see AuthWare running (looks like above) you can `CTRL+C` to stop.<br/>
+* If you want to add another data server
+  - Shutdown if running
+  - Change the Server ID in docker-compose-setup.yaml
+  - Run the docker-compose-setup.yaml compose
+* If you need to add a authentication only server
+  - Follow the roles and permissions in the AuthWare section
+  - Set the SETUP_TYPE to auth in docker-compose-setup.yaml
+  - Change the Server ID in docker-compose-setup.yaml
+  - Run the docker-compose-setup.yaml compose
+
+## Start the Server
+```shell
+docker compose up
+```
+* Add `-d` to the end to run in the background, but for now don't so you have easy access to logs
+
+### Upload content
+Upload some files and images to your server to ensure that there the FileWorker can access and upload data via the Framework as well and write data to the database.
+* Copy images and files to `/common/data/upload/Tripcode`
+ - File size does not matter and if its over 8MB the FW will handle the parity
+* Wait for files to get onboarded and should show up in the `#tripcode` channel
+<details>
+  <summary>Example Image</summary>
+<img width="1059" alt="Screen Shot 2022-06-29 at 13 54 12" src="https://user-images.githubusercontent.com/15165770/176503622-7df4b723-e336-4805-a16c-c42fc9c70966.png"><br/>
+<img width="1059" src="https://user-images.githubusercontent.com/15165770/176504474-6c3ebc40-7b57-4791-85df-5e8c2348e730.png" >
+</details>
+
+#### How FileWorker handles data
+* Folder mappings are set as `watch_folder` in `kanmi_channels` in the database
+1. Files are moved to a temp folder once added and the file is no longer locked by your OS
+2. Each file is handles in order arrived
+3. Thumbnails are generated, large files are broken up into parity files
+4. Files and parts are sent to the Framework over MQ
+5. Framework uploads the files to Discord and saves metadata to the database
+6. Files can then be accessed via Discord or Sequenzia
+
+### Login to Sequenzia
+<img width="1059" src="https://user-images.githubusercontent.com/15165770/176505535-0face370-64d6-4adc-b230-75bd129b9b0e.png" >
+
+* In a browser go to [http://localhost:3000](http://localhost:3000)
+* Click `Login with Discord`
+  - If you want to bypass authentication use `http://localhost:3000/discord/impersonate/YOUR_USER_ID`
+* Login with your Discord Account
+* You should see the home page with a image in the background
+  - If you don't see a image make sure you have uploaded something
+  - If you have uploaded content make sure that it actually was uploaded
+  - If all else failed repair the database with `juzo jfs repair all` in `#console` channel
+<details>
+  <summary>Example Image</summary>
+
+</details>
+
+## Closeing
+* Your FileWorker Upload folder is /common/data/upload
+* Please go to the admin console at http://localhost:6080 to access the GUI database manager (DBadger)
+  * You will have to edit SQL to do:
+    * Set inital parent channel permmisons
+    * Set a folders watchfolder name for FileWorker
+    * Set channel name overides
+    * Assign custom role mappings
+    * Etc.
+  * You may want to read the full setup guide in the Kanmi repo wiki to understand the database so you can do more advanced things
