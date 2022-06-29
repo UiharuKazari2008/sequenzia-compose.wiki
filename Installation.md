@@ -43,7 +43,7 @@ Now create your first data storage server, This is where the actual data will be
 2. Set a name for your server
 3. Give your the following permissions for the server
 
-<img src="https://user-images.githubusercontent.com/15165770/176481869-ec32edfa-9560-41b8-af0b-e21b65199d95.png" width="256" />
+<img src="https://user-images.githubusercontent.com/15165770/176548736-967f4f7f-1c01-49e6-a182-762849f0b432.png" width="256" />
 
 **Once done, DO NOT change anything until you have completed the initialization.**
 
@@ -67,6 +67,7 @@ These roles must be there and should not be removed for any reason
   - This enabled you to send commands and elevate your account
 * 🔍 Content Manager
   - This is assigned to members that should be able to moderate content
+  - This also enable ability to make administrative commands from the console in the home server
 * 🔑 Sequenzia Access
   - This is assigned to members that should be allowed to login to sequenzia
   - Just giving someone read roles does not allow login
