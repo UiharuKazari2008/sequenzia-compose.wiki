@@ -58,7 +58,8 @@ These permissions should be set for any parent/channel, Best practice is to set 
 </details>
 
 3. Open `kanmi_channels` table from the [admin console](http://127.0.0.1:6080)
-![image](https://user-images.githubusercontent.com/15165770/176539127-760aaaf1-621f-4a06-90af-de5a2fb2137a.png)
+![image](https://user-images.githubusercontent.com/15165770/176554938-cccf553b-2da9-4524-9b84-8b250cef913c.png)
+
 4. Set settings
   - `nice_name` is the display name override for Sequenzia
   - `nice_title` is the page title override for Sequenzia
