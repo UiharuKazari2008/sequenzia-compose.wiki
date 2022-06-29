@@ -279,7 +279,7 @@ Create the user-config.json file in /common/config/
   "DiscordHomeGuild": "The new discord server ID",
   "discord_id": "The authware bot's OAuth client ID",
   "discord_secret": "The authware bot's OAuth client secret",
-  "discord_redirect_base": "http://127.0.0.1:3000",
+  "discord_redirect_base": "http://localhost:3000",
   "cookie_secret": "DockerKanmi@CHANGETHISDAMNSECRET",
   "enable_impersonation": true,
   "use_secure_cookie": false
@@ -360,22 +360,25 @@ Upload some files and images to your server to ensure that there the FileWorker 
 * Click `Login with Discord`
   - If you want to bypass authentication use `http://localhost:3000/discord/impersonate/YOUR_USER_ID`
 * Login with your Discord Account
+
+<img width="1059" src="https://user-images.githubusercontent.com/15165770/176509684-3f00ddc8-719b-48d3-ad0e-c015c7a8b0c1.png" >
+
 * You should see the home page with a image in the background
   - If you don't see a image make sure you have uploaded something
   - If you have uploaded content make sure that it actually was uploaded
   - If all else failed repair the database with `juzo jfs repair all` in `#console` channel
-<details>
-  <summary>Example Image</summary>
+* Click the `Latest Media` icon in the quick access bar
 
-</details>
+<img width="1059" src="https://user-images.githubusercontent.com/15165770/176510260-ae161bad-5aef-4e7b-a2c8-619efa41e9d5.png" >
 
-## Closeing
-* Your FileWorker Upload folder is /common/data/upload
-* Please go to the admin console at http://localhost:6080 to access the GUI database manager (DBadger)
-  * You will have to edit SQL to do:
-    * Set inital parent channel permmisons
-    * Set a folders watchfolder name for FileWorker
-    * Set channel name overides
-    * Assign custom role mappings
-    * Etc.
-  * You may want to read the full setup guide in the Kanmi repo wiki to understand the database so you can do more advanced things
+* You should now be able to see the content you uploaded, any files you can check with `Files` button
+
+<img width="1059" src="https://user-images.githubusercontent.com/15165770/176510591-c0dd6320-eca8-44ec-bb99-fbcb20763b07.png" ><br/>
+<img width="1059" src="https://user-images.githubusercontent.com/15165770/176510655-07641e9a-f039-4c55-9b46-20ccb2ca3e3a.png" >
+
+### Upload to Sequenzia via Web
+* Open the menu by clicking your profile icon
+* Click `Upload` > `Upload Files` from the Menu bar
+* Choose a location, like Tripcode
+* Browser for a files and click Upload
+* Now click `Gallery` or `Files` depending on if you uploaded a image or file
