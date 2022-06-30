@@ -305,7 +305,11 @@ docker build --no-cache -t acr/across-kanmi:latest ./base
 The base image will take a while to build! (even on a i9 this still takes a while to build the dependencies)
 
 ## Initialize the server
-Edit the `docker-compose-setup.yaml` file
+Replace `YOURSERVERIDHERE` with your new discord server ID and run the command bellow:
+```shell
+sed -i 's/\(SETUP_SERVERID: \).*/\1YOURSERVERIDHERE/g' docker-compose-setup.yaml
+Or edit the `docker-compose-setup.yaml` file if your are not running linux
+```
 - SETUP_TYPE should be set to `storage`
 - SETUP_SERVERID should be your servers ID
 ```yaml
