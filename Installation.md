@@ -1,8 +1,7 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
 # Prerequisites
-- Docker
-- Docker Compose
+- Docker and Docker Compose Plugin [Ubuntu](https://docs.docker.com/engine/install/ubuntu/) [Windows](https://docs.docker.com/desktop/windows/install/) [Mac](https://docs.docker.com/desktop/mac/install/)
 - 4 Cores
 - 4 GB RAM MINIMUM
   - This is a heavy system with everything on a single host
