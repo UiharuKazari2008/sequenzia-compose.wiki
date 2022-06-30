@@ -210,6 +210,7 @@ These permissions should be set for the bot
     * Add Redirect
       - http://localhost:3000/discord/callback
       - For external access, you will need to read the section at the end of the readme
+    * Save
 <details>
   <summary>Example Image</summary>
 <img src="https://user-images.githubusercontent.com/15165770/176492929-9b20b1f4-54cd-4cc4-a5a6-9f9ada0e623b.png" width="800" />
@@ -221,6 +222,7 @@ These permissions should be set for the bot
     * Disable Public Bot
     * <b>Enable both `Privileged Gateway Intents`</b>
         * You are responsible for getting you instance of the Bot verified if you are installing this on more then 100 servers
+    * Save
 <details>
   <summary>Example Image</summary>
 <img src="https://user-images.githubusercontent.com/15165770/176493309-6cc34956-d304-4423-a49f-eee413182fad.png" width="800" />
