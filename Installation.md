@@ -8,6 +8,7 @@
   - This is a heavy system with everything on a single host
 - About an hour of your time
 - **Make sure your Discord client is in Developer Mode to be able to Copy IDs: User Settings > Advanced > Developer Mode**<br/>
+- Notepad Application
 
 # Setup a new Discord Server
 This will guide you on how to create a new server based on the included template<br/>
@@ -220,7 +221,7 @@ These permissions should be set for the bot
     * Add Bot
     * Click `Reset Token` and Copy Token to a notepad
     * Disable Public Bot
-    * <b>Enable both `Privileged Gateway Intents`</b>
+    * <b>Enable both `Privileged Gateway Intents` (`Presence Intent` and `Server Members Intent`)</b>
         * You are responsible for getting you instance of the Bot verified if you are installing this on more then 100 servers
     * Save
 <details>
@@ -231,7 +232,7 @@ These permissions should be set for the bot
 * Add the Bot to your Community Servers and Data Server
     * Open a new tab and add the bot to your new data storage server: `https://discord.com/oauth2/authorize?client_id=123456789012345678&scope=bot+applications.commands`<br/>
       - Replace `123456789012345678` with your Application ID<br/>
-    * Once Added to the Server add the bot to the "Security Engine" Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
+    * Once Added to the Server, Assign the `🔐 Security Engine` Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
 <details>
   <summary>Example Image</summary>
 <img src="https://user-images.githubusercontent.com/15165770/176493671-18fe511d-2e7f-4d12-ae12-afa5199150e8.png" width="800" /><br/>
@@ -257,17 +258,17 @@ These permissions should be set for the bot
     * Add Bot
     * Click `Reset Token` and Copy Token to a notepad
     * Disable Public Bot
-    * <b>Enable both `Privileged Gateway Intents` and `Message Content Intent`</b>
+    * <b>Enable **all** 3 `Privileged Gateway Intents` (`Presence Intent, `Server Members Intent` and `Message Content Intent`)</b>
         * You are responsible for getting you instance of the Bot verified if you are installing this on more then 100 servers
 <details>
   <summary>Example Image</summary>
 <img src="https://user-images.githubusercontent.com/15165770/176495995-296bcb7f-8cb1-4350-88d8-eed7ae8ace0d.png" width="800" />
 </details>
 
-* Add the Bot to your Community Servers and Data Server
+* Add the Bot to your Data Server(s) only
     * Open a new tab and add the bot to your new data storage server: `https://discord.com/oauth2/authorize?client_id=123456789012345678&scope=bot+applications.commands`<br/>
       - Replace `123456789012345678` with your Application ID<br/>
-    * Once Added to the Server add the bot to the "System Engine" Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
+    * Once Added to the Server, Assign the "⚡ System Engine" Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
 <details>
   <summary>Example Image</summary>
 <img src="https://user-images.githubusercontent.com/15165770/176496282-4b65898b-d173-4942-be72-e9f74e4c304a.png" width="256" />
