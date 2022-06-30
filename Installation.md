@@ -41,7 +41,7 @@ Now create your first data storage server, This is where the actual data will be
 
 1. Add a image to your server, _If you want to use the default there is one provided in `/assets/seq.png` and `/assets/datastore.png`_
 2. Set a name for your server
-3. Give your the following permissions for the server
+3. Give your user account in the server the following permissions (All except the Engine(s), Data Reader, and Modules)
 
 <img src="https://user-images.githubusercontent.com/15165770/176548736-967f4f7f-1c01-49e6-a182-762849f0b432.png" width="256" />
 
