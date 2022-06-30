@@ -289,6 +289,13 @@ Create the user-config.json file in /common/config/
   "use_secure_cookie": false
 }
 ```
+Replace the values with the values you have copied during the above steps:
+* Discord_Key - The Framework Bot Token
+* Authware_Key - The AuthWare Bot Token
+* DiscordHomeGuild - The Newly created discord server's ID (Right Click on the server and click Copy ID)
+* discord_id - The AuthWare OAuth Client ID
+* discord_secret - The AuthWare OAuth Client Secret
+* cookie_secret - Set some random string to salt your cookies
 <b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b>
 
 # Build and Initialize
@@ -333,7 +340,7 @@ Once you see AuthWare running (looks like above) you can `CTRL+C` to stop.<br/>
 
 ## Start the Server
 ```shell
-docker compose up
+docker compose -f docker-compose.yaml -f docker-compose-manager.yaml up
 ```
 * Add `-d` to the end to run in the background, but for now don't so you have easy access to logs
 
