@@ -39,7 +39,7 @@ Now create your first data storage server, This is where the actual data will be
 
 <img src="https://user-images.githubusercontent.com/15165770/176483798-c8c5d2d3-d0ac-4919-8bd7-852e3eb21087.png" width="1024" />
 
-1. Add a image to your server, _If you want to use the default there is one provided in `/assets/seq.png` and `/assets/datastore.png`_
+1. Add a image to your server, _If you want to use the default there is [Sequenzia Logo](https://github.com/UiharuKazari2008/kanmi/raw/main/assets/seq.png) or [Datastore Logo](https://github.com/UiharuKazari2008/kanmi/raw/main/assets/datastore.png)_
 2. Set a name for your server
 3. Give your user account in the server the following permissions (All except the Engine(s), Data Reader, and Modules)
 
@@ -196,7 +196,7 @@ These permissions should be set for the bot
 ### [Create the Discord Application](https://ptb.discord.com/developers/applications) for AuthWare
 * Click New Application
     * Set a name, Users will see this when they login
-    * Set a image, You can use the /assets/authware.png image for the application
+    * Set a image, You can use the [AuthWare Logo](https://github.com/UiharuKazari2008/kanmi/raw/main/assets/authware.png) image for the application
     * Set a description
         * Example: Sequenzia-compatible Single Sign-on Authentication Interface
         * Anything you put here IS PUBLIC and is show in the applications section of a users account
@@ -251,7 +251,7 @@ These permissions should be set for the bot
 ### [Create the Discord Application](https://ptb.discord.com/developers/applications) for Framework
 * Click New Application
     * Set a name, Users will see this when they login
-    * Set a image, You can use the /assets/system.png image for the application
+    * Set a image, You can use the [System Logo](https://github.com/UiharuKazari2008/kanmi/raw/main/assets/system.png) image for the application
     * Set a description
 * Go to Bot
     * Add Bot
@@ -308,8 +308,8 @@ The base image will take a while to build! (even on a i9 this still takes a whil
 Replace `YOURSERVERIDHERE` with your new discord server ID and run the command bellow:
 ```shell
 sed -i 's/\(SETUP_SERVERID: \).*/\1YOURSERVERIDHERE/g' docker-compose-setup.yaml
-Or edit the `docker-compose-setup.yaml` file if your are not running linux
 ```
+Or edit the `docker-compose-setup.yaml` file if your are not running linux
 - SETUP_TYPE should be set to `storage`
 - SETUP_SERVERID should be your servers ID
 ```yaml
