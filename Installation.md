@@ -288,7 +288,7 @@ Create the config file in `/common/config/user-config.json`
   "DiscordHomeGuild": "The new discord server ID",
   "discord_id": "The authware bot's OAuth client ID",
   "discord_secret": "The authware bot's OAuth client secret",
-  "discord_redirect_base": "http://localhost:3000",
+  "base_url": "http://localhost:3000",
   "cookie_secret": "DockerKanmi@CHANGETHISDAMNSECRET",
   "enable_impersonation": true,
   "use_secure_cookie": false
