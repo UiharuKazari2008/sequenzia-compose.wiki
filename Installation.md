@@ -5,7 +5,7 @@ I will not provide any support if you gloss over sections that specifically tell
 
 # Prerequisites
 - Docker and Docker Compose Plugin ([Ubuntu](https://docs.docker.com/engine/install/ubuntu/), [Mac](https://docs.docker.com/desktop/mac/install/), [Windows](https://docs.docker.com/desktop/windows/install/))
-- Git ([Windows](https://git-scm.com/download/win))
+- Git (Preinstalled on Linux and Mac, [Windows](https://git-scm.com/download/win))
 - 4 Cores
   - i5-ish CPU Suggested, anything below is really the limits as your are running a database
 - 4 GB RAM **MINIMUM**
