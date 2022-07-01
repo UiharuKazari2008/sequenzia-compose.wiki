@@ -25,6 +25,7 @@ You also need to update the OAuth2 Redirects
 * In Redirects, Click "Add Another"
 * Paste the new URL inside the textbox
   - Same as the Base_URL and must end with `/discord/callback`
+
 ![image](https://user-images.githubusercontent.com/15165770/176834233-029ede60-509d-4ea4-9e11-69be7a1d3f61.png)
 
 ## Update
