@@ -11,10 +11,17 @@
 
 # Setup a new Discord Server
 This will guide you on how to create a new server based on the included template<br/>
-Suggestion: Create a new discord account that will be the owner of the Bots and Storage Servers<br/>
+<details>
+  <summary>Suggestion</summary>
+
+**Suggestion**<br/>
+Create a new discord account that will be the owner of the Bots and Storage Servers<br/>
 * This keeps them out of your server list
 * Prevents data loss in the event someone could gains access to your account
 * There is a built in Elevation commands in AuthWare to get permissions when you need it
+</details>
+
+
 
 ## Create the data storage server(s)
 Now create your first data storage server, This is where the actual data will be stored. You can create additional servers later for organization.<br/>
