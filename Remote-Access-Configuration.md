@@ -8,6 +8,7 @@ If you are planning on accessing the server from outside the home or on your loc
 ## /common/config/user-config.json
 ```json
   "Base_URL": "http://127.0.0.1:3000/",
+  "discord_redirect_base": "http://127.0.0.1:3000/",
   "use_secure_cookie": false
 ```
 * Replace `127.0.0.1` with your IP/Hostname/FQDN/Domain Name
