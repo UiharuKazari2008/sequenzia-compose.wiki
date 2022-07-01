@@ -23,10 +23,7 @@ Create a new discord account that will be the owner of the Bots and Storage Serv
 * There is a built in Elevation commands in AuthWare to get permissions to see the data when you need it
 </details>
 
-
-
-## Create the data storage server(s)
-Now create your first data storage server, This is where the actual data will be stored. You can create additional servers later for organization.<br/>
+Create your first data storage server, This is where the actual data will be stored. You can create additional servers later for organization.<br/>
 <details>
   <summary>Explanation</summary>
 - Data Storage servers should be separate from end users for privacy and security reason
@@ -42,7 +39,7 @@ Now create your first data storage server, This is where the actual data will be
 
 </details>
 
-### Create a new Discord server based on [this Server Template](https://discord.new/24abfE2KTdd9)<br/>
+* Create a new Discord server based on [this Server Template](https://discord.new/24abfE2KTdd9)<br/>
 
 <img src="https://user-images.githubusercontent.com/15165770/176483798-c8c5d2d3-d0ac-4919-8bd7-852e3eb21087.png" width="1024" />
 
@@ -155,7 +152,6 @@ These permissions should be set for any parent/channel, Best practice is to set 
         * If you do not want the security of elevation then "Admin Mode" but Manager Role is still required
 </details>
 
-
 <details>
   <summary>Setup an existing Discord Server for Authentication</summary>
 
@@ -198,7 +194,7 @@ These permissions should be set for the bot<br/>
 
 </details>
 
-### [Create the Discord Application](https://ptb.discord.com/developers/applications) for AuthWare
+* Go to [Discord Application](https://ptb.discord.com/developers/applications)
 * Click New Application
     * Set a name, Users will see this when they login
     * Set a image, You can use the [AuthWare Logo](https://github.com/UiharuKazari2008/kanmi/raw/main/assets/authware.png) image for the application
@@ -253,7 +249,7 @@ These permissions should be set for the bot<br/>
 
 </details>
 
-### [Create the Discord Application](https://ptb.discord.com/developers/applications) for Framework
+* Go to [Discord Application](https://ptb.discord.com/developers/applications)
 * Click New Application
     * Set a name, Users will see this when they login
     * Set a image, You can use the [System Logo](https://github.com/UiharuKazari2008/kanmi/raw/main/assets/system.png) image for the application
@@ -269,7 +265,7 @@ These permissions should be set for the bot<br/>
 <img src="https://user-images.githubusercontent.com/15165770/176495995-296bcb7f-8cb1-4350-88d8-eed7ae8ace0d.png" width="800" />
 </details>
 
-* Add the Bot to your Data Server(s) only
+* Add the Bot to your new Discord Server (Not the community servers)
     * Open a new tab and add the bot to your new data storage server: `https://discord.com/oauth2/authorize?client_id=123456789012345678&scope=bot+applications.commands`<br/>
       - Replace `123456789012345678` with your Application ID<br/>
     * Once Added to the Server, Assign the "⚡ System Engine" Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
@@ -278,8 +274,13 @@ These permissions should be set for the bot<br/>
 <img src="https://user-images.githubusercontent.com/15165770/176496282-4b65898b-d173-4942-be72-e9f74e4c304a.png" width="256" />
 </details>
 
+# Download the Compose Scripts
+1. [Download this projects files](https://github.com/UiharuKazari2008/sequenzia-compose/archive/refs/heads/main.zip) and extract them in a place you will be keeping them. Example: Your Documents folder or your home folder.
+  - **ANYWHERE BUT YOUR DOWNLOADS FOLDER, DO NOT JUST UNZIP IT AND KEEP IT IN YOUR DOWNLOADS FOLDER**
+2. Open a terminal (or PowerShell) and go to the directory
+
 # Create Setup Configuration File
-Create the user-config.json file in /common/config/
+Create the config file in `/common/config/user-config.json`
 ```json
 {
   "Discord_Key": "The framework bots token",
@@ -302,7 +303,7 @@ Replace the values with the values you have copied during the above steps:
 * cookie_secret - Set some random string to salt your cookies
 <b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b>
 
-# Build and Initialize
+# Build the base image
 ## Build the base image
 ```shell
 docker build --no-cache -t acr/across-kanmi:latest ./base
