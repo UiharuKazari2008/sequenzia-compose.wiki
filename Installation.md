@@ -303,13 +303,6 @@ Replace the values with the values you have copied during the above steps:
 * cookie_secret - Set some random string to salt your cookies
 <b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b>
 
-# Build the base image
-## Build the base image
-```shell
-docker build --no-cache -t acr/across-kanmi:latest ./base
-```
-The base image will take a while to build! (even on a i9 this still takes a while to build the dependencies)
-
 ## Initialize the server
 Replace `YOURSERVERIDHERE` with your new discord server ID and run the command bellow:
 ```shell
@@ -403,10 +396,10 @@ Upload some files and images to your server to ensure that there the FileWorker 
 * Browser for a files and click Upload
 * Now click `Gallery` or `Files` depending on if you uploaded a image or file
 
-# Update
-To install any new updates or if you update the base config files (not user-config.json)
+# Update Base Image
+To install a new base image or if you update the base config files (not user-config.json)
 ```shell
-docker build --no-cache -t acr/across-kanmi:latest ./base
+docker build --no-cache -t kihara/across-base:latest ./base
 docker compose build --no-cache
 docker compose up
 ```
