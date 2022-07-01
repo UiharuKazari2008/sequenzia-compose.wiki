@@ -17,6 +17,16 @@ If you are planning on accessing the server from outside the home or on your loc
   - Remove`:3000` 
   - Set `"use_secure_cookie": true`
 
+## Discord Redirects
+You also need to update the OAuth2 Redirects
+* Open [Discord applications](https://ptb.discord.com/developers/applications)
+* Select AuthWare
+* Go to OAuth2
+* In Redirects, Click "Add Another"
+* Paste the new URL inside the textbox
+  - Same as the Base_URL and must end with `/discord/callback`
+![image](https://user-images.githubusercontent.com/15165770/176834233-029ede60-509d-4ea4-9e11-69be7a1d3f61.png)
+
 ## Update
 If you are using the admin desktop
 ```shell
