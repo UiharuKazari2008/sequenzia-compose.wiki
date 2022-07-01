@@ -337,7 +337,8 @@ Now startup with only the authentication core and wait for AuthWare to show that
 ```shell
 docker compose up database mq authware
 ```
-**Once you have successfully setup the server, NEVER run the storage setup agist an existing server. All data in the database for that server will be removed**<br/>
+**Once you have successfully setup a server, NEVER run the storage setup against an existing server. All data in the database for that server will be removed**<br/>
+- If you get a error regarding the base image not being available you will need to [compile it for your system architecture](#update-base-image-advanced) if your not using AMD64
 
 <img width="1059" alt="Screen Shot 2022-06-29 at 13 39 35" src="https://user-images.githubusercontent.com/15165770/176501009-51f65fa1-d811-45b4-9914-9a550452e280.png">
 <img width="1059" alt="Screen Shot 2022-06-29 at 13 40 40" src="https://user-images.githubusercontent.com/15165770/176501165-1ea005c2-ec11-4076-a611-90ce4e30b54f.png"><br/>
