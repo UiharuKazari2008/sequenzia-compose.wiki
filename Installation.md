@@ -14,7 +14,6 @@ This will guide you on how to create a new server based on the included template
 <details>
   <summary>Suggestion</summary>
 
-**Suggestion**<br/>
 Create a new discord account that will be the owner of the Bots and Storage Servers<br/>
 * This keeps them out of your server list
 * Prevents data loss in the event someone could gains access to your account
@@ -27,9 +26,6 @@ Create a new discord account that will be the owner of the Bots and Storage Serv
 Now create your first data storage server, This is where the actual data will be stored. You can create additional servers later for organization.<br/>
 <details>
   <summary>Important Notes</summary>
-
-**Important Notes**
-
 - Data Storage servers should be separate from end users for privacy and security reason
     - Community members and administrators that are not actual sequenzia server administrators should NEVER have access to data storage servers.
     - There is very little administration that can be done outside of Sequenzia due to the sheer amount of data that can add up and become burred into the channels.
@@ -57,7 +53,7 @@ Now create your first data storage server, This is where the actual data will be
 <details>
   <summary>Roles</summary>
 
-**System Roles**
+**System Roles**<br/>
 These roles must be there and should not be removed for any reason
 
 * 🔐 Security Engine
@@ -78,7 +74,7 @@ These roles must be there and should not be removed for any reason
   - This is assigned to members that should be allowed to login to sequenzia
   - Just giving someone read roles does not allow login
 
-**Special Roles**
+**Special Roles**<br/>
 These are reserved roles and are not required but are still used
 
 * 📀 Data Reader
@@ -86,7 +82,7 @@ These are reserved roles and are not required but are still used
 * 🧱 Modules
   - This is a "read and write" permission that can be used for other bots, by default it only allows access to the console and such but you can assign it to channels as needed
 
-**Names Roles**
+**Names Roles**<br/>
 Used to assign virtual persimmons to groups of channels in Sequenzia, See later in the guide. You should follow this system when creating new roles.
 * 🎫 _Name_
   - Read
@@ -95,8 +91,8 @@ Used to assign virtual persimmons to groups of channels in Sequenzia, See later 
 * 🔨 _Name_
   - Manage
 
-**Permissions**
-These permissions should be set for any parent/channel, Best practice is to set up parents so children do the correct permissions
+**Permissions**<br/>
+These permissions should be set for any parent/channel, Best practice is to set up parents so children do the correct permissions<br/>
 
 **System Engine**
 * General
@@ -140,7 +136,6 @@ These permissions should be set for any parent/channel, Best practice is to set 
 <details>
   <summary>Important Notes</summary>
 
-**Important Notes**
 * You can add this bot to any any existing server as long as you create the required roles
 * New servers must be registered with the database manually
 * Each AuthWare Server should each have similar Roles like bellow
@@ -160,10 +155,10 @@ These permissions should be set for any parent/channel, Best practice is to set 
 <details>
   <summary>Setup an existing Discord Server for Authentication</summary>
 
-**Roles**
+**Roles**<br/>
 You will want to enable a server that contains members to be AuthWare enabled, this will provision users with server specific authentication with the appropriate roles to access Sequenzia and its contents. If a user is a member of multiple servers, the server priority number is used to know what user data and profile is used. User banners are only used from the server profile, this is a issue with discord's API its self.
 
-**System Roles**
+**System Roles**<br/>
 These roles must be there and should not be removed for any reason, The names should match during the installation time and can be changed AFTER you have added and checked that its working
 
 * 🔐 Security Engine
@@ -180,7 +175,7 @@ These roles must be there and should not be removed for any reason, The names sh
   - This is assigned to members that should be allowed to login to sequenzia
   - Just giving someone read roles does not allow login
 
-**Names Roles**
+**Names Roles**<br/>
 Used to assign virtual persimmons to groups of channels in Sequenzia. You should follow this system when creating new roles.
 * 🎫 _Name_
   - Read
@@ -189,10 +184,10 @@ Used to assign virtual persimmons to groups of channels in Sequenzia. You should
 * 🔨 _Name_
   - Manage
 
-**Role Permissions**
-These permissions should be set for the bot
+**Role Permissions**<br/>
+These permissions should be set for the bot<br/>
 
-**Security Engine**
+**Security Engine**<br/>
 * This should be the highest role in the server
 * General
   - Manage Roles
