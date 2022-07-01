@@ -16,44 +16,44 @@ Here are a list of actions that are automatically handled by the framework
 <details>
   <summary>Roles</summary>
 
-### Permissions
+**Permissions**</br>
 These permissions should be set for any parent/channel, Best practice is to set up parents so children do the correct permissions
 
-#### System Engine
-##### General
-* View Channels
-* Manage Channels
-##### Membership 
-* Send Messages
-* Send Messages in Threads
-* Create Public/Private Threads
-* Embed Links
-* Attach Files
-* Add Reactions
-* Manage Messages
-* Manage Threads
-* Read Message History
-##### Voice
-* Connect
-* Speak
+**System Engine**
+* General
+  - View Channels
+  - Manage Channels
+* Membership 
+  - Send Messages
+  - Send Messages in Threads
+  - Create Public/Private Threads
+  - Embed Links
+  - Attach Files
+  - Add Reactions
+  - Manage Messages
+  - Manage Threads
+  - Read Message History
+* Voice
+  - Connect
+  - Speak
 
-#### Admin Mode
-##### General
-* View Channels
-* Manage Channels
-##### Membership 
-* Add Reactions
-* Manage Messages
-* Manage Threads
-* Read Message History
+**Admin Mode**
+* General
+  - View Channels
+  - Manage Channels
+* Membership 
+  - Add Reactions
+  - Manage Messages
+  - Manage Threads
+  - Read Message History
 
-#### Data Reader
-##### General
-* View Channels
-##### Membership
-* Read Message History
-##### Voice
-* Connect
+**Data Reader**
+* General
+  - View Channels
+* Membership
+  - Read Message History
+* Voice
+  - Connect
 
 </details>
 
