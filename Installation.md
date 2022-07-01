@@ -345,15 +345,15 @@ docker compose up database mq authware
 ^ You should see `[Discord] Connected successfully to Discord!` and the account should match
 
 Once you see AuthWare running (looks like above) you can `CTRL+C` to stop.<br/>
+
 * If you want to add another data server
-  - Shutdown if running
-  - Change the Server ID in docker-compose-setup.yaml
-  - Run the docker-compose-setup.yaml compose
+  - Follow the above steps again with the new server ID
+  - Restart AuthWare `docker compose restart authware`
 * If you need to add a authentication only server
   - Follow the roles and permissions in the AuthWare section
-  - Set the SETUP_TYPE to auth in docker-compose-setup.yaml
-  - Change the Server ID in docker-compose-setup.yaml
-  - Run the docker-compose-setup.yaml compose
+  - Follow the above steps again with the new server ID
+  - Change the setup type: `SETUP_TYPE: auth`
+  - Restart AuthWare `docker compose restart authware`
 
 ## Start the Server
 ```shell
