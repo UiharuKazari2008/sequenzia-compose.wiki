@@ -15,3 +15,15 @@ If you are planning on accessing the server from outside the home or on your loc
   - Replace `http` with `https`
   - Remove`:3000` 
   - Set `"use_secure_cookie": true`
+
+## Update
+If you are using the admin desktop
+```shell
+docker compose -f docker-compose.yaml -f docker-compose-manager.yaml restart
+```
+if not then
+```shell
+docker compose restart
+```
+
+You should now be able to access the host and login correctly
