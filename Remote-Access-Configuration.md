@@ -1,0 +1,17 @@
+<img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
+
+---
+
+If you are planning on accessing the server from outside the home or on your local network, you will need to follow these steps. 
+
+# Configuration Files
+## /common/config/user-config.json
+```json
+  "Base_URL": "http://127.0.0.1:3000/",
+  "use_secure_cookie": false
+```
+* Replace `127.0.0.1` with your IP/Hostname/FQDN/Domain Name
+* If you plan on putting this behind a HTTPS Reverse Proxy
+  - Replace `http` with `https`
+  - Remove`:3000` 
+  - Set `"use_secure_cookie": true`
