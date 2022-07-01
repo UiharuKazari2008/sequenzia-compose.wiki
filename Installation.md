@@ -303,7 +303,7 @@ Replace the values with the values you have copied during the above steps:
 * cookie_secret - Set some random string to salt your cookies
 <b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b>
 
-## Initialize the server
+# Initialize the server
 Replace `YOURSERVERIDHERE` with your new discord server ID and run the command bellow:
 ```shell
 sed -i 's/\(SETUP_SERVERID: \).*/\1YOURSERVERIDHERE/g' docker-compose-setup.yaml
@@ -346,7 +346,7 @@ docker compose -f docker-compose.yaml -f docker-compose-manager.yaml up
 ```
 * Add `-d` to the end to run in the background, but for now don't so you have easy access to logs
 
-### Upload content
+## Upload your first content
 Upload some files and images to your server to ensure that there the FileWorker can access and upload data via the Framework as well and write data to the database.
 * Copy images and files to `/common/data/upload/Tripcode`
  - File size does not matter and if its over 8MB the FW will handle the parity
@@ -357,7 +357,9 @@ Upload some files and images to your server to ensure that there the FileWorker 
 <img width="1059" src="https://user-images.githubusercontent.com/15165770/176504474-6c3ebc40-7b57-4791-85df-5e8c2348e730.png" >
 </details>
 
-#### How FileWorker handles data
+<details>
+  <summary>How FileWorker handles data</summary>
+
 * Folder mappings are set as `watch_folder` in `kanmi_channels` in the database
 1. Files are moved to a temp folder once added and the file is no longer locked by your OS
 2. Each file is handles in order arrived
@@ -365,8 +367,9 @@ Upload some files and images to your server to ensure that there the FileWorker 
 4. Files and parts are sent to the Framework over MQ
 5. Framework uploads the files to Discord and saves metadata to the database
 6. Files can then be accessed via Discord or Sequenzia
+</details>
 
-## Login to Sequenzia
+# Login to Sequenzia
 <img width="1059" src="https://user-images.githubusercontent.com/15165770/176505535-0face370-64d6-4adc-b230-75bd129b9b0e.png" >
 
 * In a browser go to [http://localhost:3000](http://localhost:3000)
@@ -389,14 +392,14 @@ Upload some files and images to your server to ensure that there the FileWorker 
 <img width="1059" src="https://user-images.githubusercontent.com/15165770/176510591-c0dd6320-eca8-44ec-bb99-fbcb20763b07.png" ><br/>
 <img width="1059" src="https://user-images.githubusercontent.com/15165770/176510655-07641e9a-f039-4c55-9b46-20ccb2ca3e3a.png" >
 
-### Upload to Sequenzia via Web
+## Upload to Sequenzia via Web
 * Open the menu by clicking your profile icon
 * Click `Upload` > `Upload Files` from the Menu bar
 * Choose a location, like Tripcode
 * Browser for a files and click Upload
 * Now click `Gallery` or `Files` depending on if you uploaded a image or file
 
-# Update Base Image
+# Update Base Image (Advanced)
 To install a new base image or if you update the base config files (not user-config.json)
 ```shell
 docker build --no-cache -t kihara/across-base:latest ./base
