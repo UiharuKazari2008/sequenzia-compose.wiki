@@ -29,11 +29,6 @@ You also need to update the OAuth2 Redirects
 ![image](https://user-images.githubusercontent.com/15165770/176834233-029ede60-509d-4ea4-9e11-69be7a1d3f61.png)
 
 # Update
-If you are using the admin desktop
-```shell
-docker compose -f docker-compose.yaml -f docker-compose-manager.yaml restart
-```
-if not then
 ```shell
 docker compose restart
 ```
