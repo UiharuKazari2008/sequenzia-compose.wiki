@@ -12,12 +12,12 @@
 # Setup a new Discord Server
 This will guide you on how to create a new server based on the included template<br/>
 <details>
-  <summary>Suggestion</summary>
+  <summary>Best Practices</summary>
 
-Create a new discord account that will be the owner of the Bots and Storage Servers<br/>
-* This keeps them out of your server list
+Create a new discord account that will be the owner of the Bots and Storage Servers
+* This keeps them out of your server list and enforces restrictions on the visible channels
 * Prevents data loss in the event someone could gains access to your account
-* There is a built in Elevation commands in AuthWare to get permissions when you need it
+* There is a built in Elevation commands in AuthWare to get permissions to see the data when you need it
 </details>
 
 
@@ -25,16 +25,17 @@ Create a new discord account that will be the owner of the Bots and Storage Serv
 ## Create the data storage server(s)
 Now create your first data storage server, This is where the actual data will be stored. You can create additional servers later for organization.<br/>
 <details>
-  <summary>Important Notes</summary>
+  <summary>Explanation</summary>
 - Data Storage servers should be separate from end users for privacy and security reason
     - Community members and administrators that are not actual sequenzia server administrators should NEVER have access to data storage servers.
     - There is very little administration that can be done outside of Sequenzia due to the sheer amount of data that can add up and become burred into the channels.
+    - End users with modified Discord clients are able to snoop on the contents of a server without having permissions or access to channels if they are members
 - There should always be a "Home Server" that all logging and commands will occur in, this first server should be it
 - Users that will login and access Sequenzia will be in a separate "AuthWare Enabled" server.
     - You do not have to but if you want to add other users its easier to just add roles in a existing community
     - To start your first servers will have AuthWare enabled, please disable it after you have setup AuthWare on a server.
 
-**It is not suggested that you use an existing server if this is your first time and are new to the structure of JuneFS. You can later add an exiting server by manually setting the records in the database. (Not newby stuff)**<br/>
+**It is not suggested that you use an existing server if this is your first time and are new to the structure of JuneFS. You can later add an exiting server by manually setting the records in the database and creating the required roles. (Not newby stuff)**<br/>
 
 </details>
 
