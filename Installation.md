@@ -275,12 +275,17 @@ These permissions should be set for the bot<br/>
 </details>
 
 # Download the Compose Scripts
+```shell
+cd ~/
+git clone https://github.com/UiharuKazari2008/sequenzia-compose
+cd sequenzia-compose
+```
 1. [Download this projects files](https://github.com/UiharuKazari2008/sequenzia-compose/archive/refs/heads/main.zip) and extract them in a place you will be keeping them. Example: Your Documents folder or your home folder.
   - **ANYWHERE BUT YOUR DOWNLOADS FOLDER, DO NOT JUST UNZIP IT AND KEEP IT IN YOUR DOWNLOADS FOLDER**
 2. Open a terminal (or PowerShell) and go to the directory
 
 # Create Setup Configuration File
-Create the config file in `/common/config/user-config.json`
+Create the config file in `common/config/user-config.json`
 ```json
 {
   "Discord_Key": "The framework bots token",
@@ -304,19 +309,14 @@ Replace the values with the values you have copied during the above steps:
 <b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b>
 
 # Initialize the server
-Replace `YOURSERVERIDHERE` with your new discord server ID and run the command bellow:
-```shell
-sed -i 's/\(SETUP_SERVERID: \).*/\1YOURSERVERIDHERE/g' docker-compose-setup.yaml
+Update `common/config/setup-authware.env`
+```env
+SETUP_TYPE: storage
+SETUP_SERVERID: 991507209546633236
 ```
-Or edit the `docker-compose-setup.yaml` file if your are not running linux
 - SETUP_TYPE should be set to `storage`
-- SETUP_SERVERID should be your servers ID
-```yaml
-kanni-authware:
-    environment:
-      SETUP_TYPE: storage
-      SETUP_SERVERID: 991507209546633236
-```
+- SETUP_SERVERID should be your new servers ID
+**Make sure to remove the `#` in front of the 2 bottom lines**
 
 Now run the setup compose and wait for AuthWare to show that it has booted correctly
 ```shell
