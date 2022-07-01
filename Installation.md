@@ -350,7 +350,7 @@ Once you see AuthWare running (looks like above) you can `CTRL+C` to stop.<br/>
   - Follow the above steps again with the new server ID
   - Restart AuthWare `docker compose restart authware`
 * If you need to add a authentication only server
-  - Follow the roles and permissions in the AuthWare section
+  - Follow the "Setup an existing Discord Server for Authentication" in [AuthWare section](#create-the-authware-application)
   - Follow the above steps again with the new server ID
   - Change the setup type: `SETUP_TYPE: auth`
   - Restart AuthWare `docker compose restart authware`
