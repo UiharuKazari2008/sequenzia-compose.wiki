@@ -17,7 +17,7 @@ If you are planning on accessing the server from outside the home or on your loc
   - Remove`:3000` 
   - Set `"use_secure_cookie": true`
 
-## Discord Redirects
+# Discord Redirects
 You also need to update the OAuth2 Redirects
 * Open [Discord applications](https://ptb.discord.com/developers/applications)
 * Select AuthWare
@@ -28,7 +28,7 @@ You also need to update the OAuth2 Redirects
 
 ![image](https://user-images.githubusercontent.com/15165770/176834233-029ede60-509d-4ea4-9e11-69be7a1d3f61.png)
 
-## Update
+# Update
 If you are using the admin desktop
 ```shell
 docker compose -f docker-compose.yaml -f docker-compose-manager.yaml restart
