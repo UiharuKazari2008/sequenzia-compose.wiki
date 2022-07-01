@@ -258,7 +258,7 @@ These permissions should be set for the bot<br/>
     * Add Bot
     * Click `Reset Token` and Copy Token to a notepad
     * Disable Public Bot
-    * <b>Enable **all** 3 `Privileged Gateway Intents` (`Presence Intent, `Server Members Intent` and `Message Content Intent`)</b>
+    * <b>Enable **all** 3 `Privileged Gateway Intents` (`Presence Intent`, `Server Members Intent` and `Message Content Intent`)</b>
         * You are responsible for getting you instance of the Bot verified if you are installing this on more then 100 servers
 <details>
   <summary>Example Image</summary>
@@ -268,7 +268,7 @@ These permissions should be set for the bot<br/>
 * Add the Bot to your new Discord Server (Not the community servers)
     * Open a new tab and add the bot to your new data storage server: `https://discord.com/oauth2/authorize?client_id=123456789012345678&scope=bot+applications.commands`<br/>
       - Replace `123456789012345678` with your Application ID<br/>
-    * Once Added to the Server, Assign the "⚡ System Engine" Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
+    * Once Added to the Server, Assign the `⚡ System Engine` Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
 <details>
   <summary>Example Image</summary>
 <img src="https://user-images.githubusercontent.com/15165770/176496282-4b65898b-d173-4942-be72-e9f74e4c304a.png" width="256" />
@@ -280,6 +280,7 @@ cd ~/
 git clone https://github.com/UiharuKazari2008/sequenzia-compose
 cd sequenzia-compose
 ```
+or manually download the files:
 1. [Download this projects files](https://github.com/UiharuKazari2008/sequenzia-compose/archive/refs/heads/main.zip) and extract them in a place you will be keeping them. Example: Your Documents folder or your home folder.
   - **ANYWHERE BUT YOUR DOWNLOADS FOLDER, DO NOT JUST UNZIP IT AND KEEP IT IN YOUR DOWNLOADS FOLDER**
 2. Open a terminal (or PowerShell) and go to the directory
@@ -316,11 +317,11 @@ SETUP_SERVERID: 991507209546633236
 ```
 - SETUP_TYPE should be set to `storage`
 - SETUP_SERVERID should be your new servers ID
-**Make sure to remove the `#` in front of the 2 bottom lines**
+- **Make sure to remove the `#` in front of the 2 bottom lines**
 
-Now run the setup compose and wait for AuthWare to show that it has booted correctly
+Now startup with only the authentication core and wait for AuthWare to show that it has booted correctly
 ```shell
-docker compose -f docker-compose-setup.yaml up
+docker compose up database mq authware
 ```
 **Once you have successfully setup the server, NEVER run the storage setup agist an existing server. All data in the database for that server will be removed**<br/>
 
