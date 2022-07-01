@@ -308,7 +308,10 @@ Create the config file in `common/config/user-config.json`
   "base_url": "http://localhost:3000",
   "cookie_secret": "DockerKanmi@CHANGETHISDAMNSECRET",
   "enable_impersonation": true,
-  "use_secure_cookie": false
+  "use_secure_cookie": false,
+  "site_name": "Sequenzia",
+  "company_name": "Academy City Research",
+  "company_email": "sequenzia@example.com"
 }
 ```
 Replace the values with the values you have copied during the above steps:
