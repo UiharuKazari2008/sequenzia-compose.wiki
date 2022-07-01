@@ -5,8 +5,7 @@ If you are planning on accessing the server from outside the home or on your loc
 # Configuration Files
 ## /common/config/user-config.json
 ```json
-  "Base_URL": "http://127.0.0.1:3000/",
-  "discord_redirect_base": "http://127.0.0.1:3000/",
+  "base_url": "http://127.0.0.1:3000/",
   "enable_impersonation": false,
   "use_secure_cookie": false
 ```
@@ -25,7 +24,7 @@ You also need to update the OAuth2 Redirects
 * Go to OAuth2
 * In Redirects, Click "Add Another"
 * Paste the new URL inside the textbox
-  - Same as the Base_URL and must end with `/discord/callback`
+  - Same as the base_url and must end with `/discord/callback`
 
 ![image](https://user-images.githubusercontent.com/15165770/176834233-029ede60-509d-4ea4-9e11-69be7a1d3f61.png)
 
