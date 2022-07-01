@@ -9,6 +9,7 @@ If you are planning on accessing the server from outside the home or on your loc
 ```json
   "Base_URL": "http://127.0.0.1:3000/",
   "discord_redirect_base": "http://127.0.0.1:3000/",
+  "enable_impersonation": false,
   "use_secure_cookie": false
 ```
 * Replace `127.0.0.1` with your IP/Hostname/FQDN/Domain Name
@@ -16,6 +17,8 @@ If you are planning on accessing the server from outside the home or on your loc
   - Replace `http` with `https`
   - Remove`:3000` 
   - Set `"use_secure_cookie": true`
+* **Remove enable_impersonation if this will available outside your home network**
+  - Failure todo so will allow anyone that knows your public discord ID to login as your account
 
 # Discord Redirects
 You also need to update the OAuth2 Redirects
