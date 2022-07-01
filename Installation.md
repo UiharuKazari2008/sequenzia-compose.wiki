@@ -1,10 +1,13 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
+# READ THE INSTRUCTIONS FULLY
+I will not provide any support if you gloss over sections that specifically tell you how to do something
+
 # Prerequisites
 - Docker and Docker Compose Plugin ([Ubuntu](https://docs.docker.com/engine/install/ubuntu/), [Windows](https://docs.docker.com/desktop/windows/install/), [Mac](https://docs.docker.com/desktop/mac/install/))
 - 4 Cores
-- 4 GB RAM MINIMUM
-  - This is a heavy system with everything on a single host
+  - i5-ish CPU Suggested, anything below is really the limits as your are running a database
+- 4 GB RAM **MINIMUM**
 - About an hour of your time
 - **Make sure your Discord client is in Developer Mode to be able to Copy IDs: User Settings > Advanced > Developer Mode**<br/>
 - Notepad Application
