@@ -1,7 +1,5 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
----
-
 If you are planning on accessing the server from outside the home or on your local network, you will need to follow these steps. 
 
 # Configuration Files
