@@ -17,7 +17,7 @@ If you are planning on accessing the server from outside the home or on your loc
   - Replace `http` with `https`
   - Remove`:3000` 
   - Set `"use_secure_cookie": true`
-* **Remove enable_impersonation if this will available outside your home network**
+* **Set enable_impersonation to false if your server will accessible outside your home network**
   - Failure todo so will allow anyone that knows your public discord ID to login as your account
 
 # Discord Redirects
