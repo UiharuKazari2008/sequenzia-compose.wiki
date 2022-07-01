@@ -13,6 +13,16 @@ I will not provide any support if you gloss over sections that specifically tell
 - **Make sure your Discord client is in Developer Mode to be able to Copy IDs: User Settings > Advanced > Developer Mode**<br/>
 - Notepad Application
 
+1. Create a new notepad document and paste this to keep track of the generated infomation:
+```
+AuthWare OAuth2 Client ID     : 
+AuthWare OAuth2 Client Secret : 
+AuthWare Bot Token            : 
+Framwwork Client ID           : 
+Framework Bot Token           : 
+Home Server ID                : 
+```
+
 # Setup a new Discord Server
 This will guide you on how to create a new server based on the included template<br/>
 <details>
