@@ -326,8 +326,8 @@ Replace the values with the values you have copied during the above steps:
 # Initialize the server
 Update `common/config/setup-authware.env`
 ```env
-SETUP_TYPE: storage
-SETUP_SERVERID: 991507209546633236
+SETUP_TYPE='storage'
+SETUP_SERVERID='991507209546633236'
 ```
 - SETUP_TYPE should be set to `storage`
 - SETUP_SERVERID should be your new servers ID
