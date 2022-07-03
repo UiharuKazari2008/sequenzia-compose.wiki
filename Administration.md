@@ -115,9 +115,11 @@ Named Roles are the actual roles that control what users to access from Sequenzi
   - Named Permission does not have to exists already
   - Name must not have spaces
 
+## Manual Database Configuration Tasks
+<details>
+  <summary>Manual Database Configuration</summary>
 
-# Manual Configuration
-## Create new parent
+**Create new parent**
 1. Create the new parent in Discord
 2. Assign the permissions below, there is no need to add named permissions (they are just for assignment and mapping)
 <details>
@@ -180,13 +182,14 @@ These permissions should be set for any parent/channel, Best practice is to set 
   - Everything else is not used or is written by discord and should not be updated
 5. Commit
 
-## Setting up a new named role
+**Setting up a new named role**
 1. Create the role in the "AuthWare Enabled" server you will be assigning it to users
   - This only needs to be done in AuthWare servers. There is no need to configure storage servers
 2. Open `discord_permissons` table from the [admin console](http://127.0.0.1:6080)
 3. Set a name for the permission
 4. Commit
 5. Set the role for the channels in `kanmi_channels`
+</details>
 
 # Enable Telegram Login
 Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`<br/>
