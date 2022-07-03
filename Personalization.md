@@ -62,19 +62,13 @@ To set custom images for server icons, create a new item in `server_avatar_overi
   ]
 ```
 
-# Set Mascot Image
+# Set Mascot Image and Advanced Customizations
 <img width="1024" alt="Screen Shot 2022-07-03 at 04 36 48" src="https://user-images.githubusercontent.com/15165770/177031953-31e9ea94-483a-4ea4-96a2-f176da7b73ec.png">
 
+You can replace any assets on the web server by placing them in the `/sequenzia-web/public/` and they will be replaced at build time<br/>
+
 The site mascot is by default is Aak and can be changed by adding a transparent PNG to `/sequenzia-web/public/static/img/aak.png`<br/>
-The image will be injected during the build proccess of the web service.
-
-```shell
-docker compose build --no-cache web
-docker compose restart web
-```
-
-# Advanced Customizations
-You can replace any assets on the web server by placing them in the `/sequenzia-web/public/` and they will be replaced at build time
+The image will be injected during the build process of the web service.
 
 ```shell
 docker compose build --no-cache web
