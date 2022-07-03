@@ -1,8 +1,10 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
 
-# Custom Logo
+# Login Logo
 <img src="https://user-images.githubusercontent.com/15165770/177031562-aa499709-93ed-49b4-af83-29d55a53071e.png" width="512" />
+
+To replace the login logo that appears next to the login options<br/>
 
 **/common/config/user-config.json**
 ```json
