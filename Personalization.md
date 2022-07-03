@@ -73,4 +73,10 @@ docker compose build --no-cache web
 docker compose restart web
 ```
 
+# Advanced Customizations
+You can replace any assets on the web server by placing them in the `/sequenzia-web/public/` and they will be replaced at build time
 
+```shell
+docker compose build --no-cache web
+docker compose restart web
+```
