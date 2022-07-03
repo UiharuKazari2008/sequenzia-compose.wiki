@@ -38,7 +38,10 @@ This is displayed at the bottom of login options to give someone the option to j
 ```
 
 # Custom Server Images
-To set custom images for server icons, create a new item in `server_avatar_overides` with the server ID as the key and the URL to the image as the value<br/>
+To set custom images for server icons, create a new item in `server_avatar_overides` with the server ID as the key and the URL to the image as the value. These can be useful if your don't want the server images to be public or you want to provide an alternative image<br/>
+
+<img src="https://user-images.githubusercontent.com/15165770/177031894-93afb0c4-7e15-4081-90d9-09884a4df83a.png" width="512" />
+
 **/common/config/user-config.json**
 ```json
   "server_avatar_overides": {
@@ -57,6 +60,17 @@ To set custom images for server icons, create a new item in `server_avatar_overi
     "Telegram: @YukimiKazari",
     "Twitter: @YukimiKazari"
   ]
+```
+
+# Set Mascot Image
+<img width="1024" alt="Screen Shot 2022-07-03 at 04 36 48" src="https://user-images.githubusercontent.com/15165770/177031953-31e9ea94-483a-4ea4-96a2-f176da7b73ec.png">
+
+The site mascot is by default is Aak and can be changed by adding a transparent PNG to `/sequenzia-web/public/static/img/aak.png`<br/>
+The image will be injected during the build proccess of the web service.
+
+```shell
+docker compose build --no-cache web
+docker compose restart web
 ```
 
 
