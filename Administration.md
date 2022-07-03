@@ -51,6 +51,7 @@ Classifications group together channels, Example being grouping all anime channe
       - `cards` - Card Layout
 * Delete Class `juzo seq layout class remove <Class ID>`
 ## Channels
+**WARNING: Channels with the same name in discord and with in the same class will result in a conflict when trying to access it with a JFS Path, channels should not have the same name within the same class.**<br/>
 Manage channel data
 * List All Chanels `juzo seq layout channel list`
 * Update Channel Data `juzo seq layout channel update <Channel ID> <Attribute> <Value>`
