@@ -31,7 +31,7 @@
 ```
 
 # Discord Server Join Link
-This is displayed at the bottom of login options to give someone the option to join your community server
+This is displayed at the bottom of login options to give someone the option to join your community server, This will be set as the `Requires a valid membership` link
 **/common/config/user-config.json**
 ```json
   "discord_join_link": "https://konpeki.gay",
