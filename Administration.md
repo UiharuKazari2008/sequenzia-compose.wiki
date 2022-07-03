@@ -90,7 +90,7 @@ Manage channel data
 * Create New Virtual Channel Group `juzo seq layout virtual_channel create <VCID> <Name>`
   - VCID must be unique
   - Spaces Accepted in Channel Name
-* Delete Class `juzo seq layout virtual_channel remove <VCID>`
+* Delete Virtual Channel Group `juzo seq layout virtual_channel remove <VCID>`
 ## Names Roles
 * List All Named Roles `juzo seq roles list`
 * Assign Name to Role `juzo seq roles assign <Role ID> <Name>`
