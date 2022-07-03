@@ -10,7 +10,7 @@ Here are a list of actions that are automatically handled by the framework
   - New parents need to be configured or created by the create-parent command
 
 # Layout Commands
-![Untitled-1](https://user-images.githubusercontent.com/15165770/177029270-f0caeb4a-486c-4e31-95d6-6399946356ad.png)
+![Untitled-1](https://user-images.githubusercontent.com/15165770/177053365-2bef0883-215b-435a-9b65-0ef27424a09e.png)
 
 All these commands must be run from the `#console` channel in discord as a admin<br/>
 ## Super
@@ -77,7 +77,7 @@ Manage channel data
   - Server ID is not required but if you need to create a parent in a another server put its ID before the name
   - Spaces Accepted in Channel Name
 ## Virtual Channel Groups
-Virtual Channel Groups can be used to group together channels
+Virtual Channel Groups can be used to group together channels, VCG can group channels from multiple server's into one
 * Examples
   - Simular channels
   - Merge channels that are cross-server
