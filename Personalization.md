@@ -55,8 +55,7 @@ To set custom images for server icons, create a new item in `server_avatar_overi
   "support_lines" : [
     "Discord: Yukimi Kazari#6650",
     "Telegram: @YukimiKazari",
-    "Twitter: @YukimiKazari",
-    "Phone: +1 484 362 9855"
+    "Twitter: @YukimiKazari"
   ]
 ```
 
