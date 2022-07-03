@@ -21,7 +21,7 @@ Superclasses are parents to classifications and are used as a way to group class
     - id: Superclass ID
     - name: Superclass Name (Spaces Accepted)
     - position: Superclass Position (Number)
-    - URI: Superclass URI Type
+    - uri: Superclass URI Type
       - `gallery` - Image Gallery
       - `files` - Files List
       - `cards` - Card Layout
@@ -43,7 +43,7 @@ Classifications group together channels, Example being grouping all anime channe
       - ![image](https://user-images.githubusercontent.com/15165770/177020978-2a2acad3-9ed4-4635-8669-d9e5e22e597a.png)
     - name: Class Name (Spaces Accepted)
     - position: Class Position (Number)
-    - URI: Class URI Type (If left blank it will reset to its parent)
+    - uri: Class URI Type (If left blank it will reset to its parent)
       - `gallery` - Image Gallery
       - `files` - Files List
       - `cards` - Card Layout
