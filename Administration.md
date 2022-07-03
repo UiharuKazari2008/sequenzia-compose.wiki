@@ -163,10 +163,19 @@ These permissions should be set for any parent/channel, Best practice is to set 
   - Everything else is not used or is written by discord and should not be updated
 5. Commit
 
-# Setting up a new named role
+## Setting up a new named role
 1. Create the role in the "AuthWare Enabled" server you will be assigning it to users
   - This only needs to be done in AuthWare servers. There is no need to configure storage servers
 2. Open `discord_permissons` table from the [admin console](http://127.0.0.1:6080)
 3. Set a name for the permission
 4. Commit
 5. Set the role for the channels in `kanmi_channels`
+
+# Enable Telegram Login
+Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`
+## /common/config/user-config.json
+```json
+  "telegram_secret" : "123456:ABCDEFG",
+  "telegram_callback_url" : "https://seq.moe/telegram/callback",
+  "telegram_bot_name" : "sequenzia_authware_bot",
+```
