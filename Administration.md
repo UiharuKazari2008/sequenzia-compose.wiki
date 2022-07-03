@@ -73,6 +73,25 @@ These permissions should be set for any parent/channel, Best practice is to set 
   - Everything else is not used or is written by discord and should not be updated
 5. Commit
 
+# Layout Commands
+All these commands must be run from the `#console` channel in discord as a admin<br/>
+## Super
+* List All Superclasses `juzo seq layout super list`
+* Create New Superclass `juzo seq layout super create <Super ID> <URI> <Position> <Name - Accepts Spaces>`
+  - Example: `juzo seq layout super create archive files 0 Archive Files`
+* Update Superclass `juzo seq layout super update <Super ID> <Attribute> <Value>`
+  - Accepted Attributes
+    - id: Superclass ID
+    - name: Superclass Name (Spaces Accepted)
+    - position: Superclass Position (Number)
+    - URI: Superclass URI Type
+      - `gallery` - Image Gallery
+      - `files` - Files List
+      - `cards` - Card Layout
+* Delete Superclass `juzo seq layout super remove <Super ID>`
+  - **Will All remove all classes associated with that superclass, please reassign them prior**
+
+
 # Permissions
 ## Setting up a new Role
 1. Create the role in the "AuthWare Enabled" server you will be assigning it to users
