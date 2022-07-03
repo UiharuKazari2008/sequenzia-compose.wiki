@@ -74,6 +74,12 @@ Manage channel data
 * Create New Parent Channel with Correct Persimmons `juzo seq layout channel create-parent [Server ID] <Parent Name>`
   - Server ID is not required but if you need to create a parent in a another server put its ID before the name
   - Spaces Accepted in Channel Name
+## Names Roles
+* Assign Name to Role `juzo seq roles assign <Role ID> <Name>`
+  - You can mention the role or provide the role ID
+  - Named Permission does not have to exists already
+  - Name must not have spaces
+
 
 # Manual Configuration
 ## Create new parent
