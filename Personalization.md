@@ -63,11 +63,17 @@ To set custom images for server icons, create a new item in `server_avatar_overi
 ```
 
 # Set Mascot Image and Advanced Customizations
-<img width="1024" alt="Screen Shot 2022-07-03 at 04 36 48" src="https://user-images.githubusercontent.com/15165770/177031953-31e9ea94-483a-4ea4-96a2-f176da7b73ec.png">
+<img width="1024" src="https://user-images.githubusercontent.com/15165770/177055095-a5b1b211-b79b-455c-aac1-0b59b322029a.png">
+
+_In the navigator the image will be fit within the page height and bottom left aligned_<br/>
+
+<img width="1024" src="https://user-images.githubusercontent.com/15165770/177054878-c5135564-bc81-41a1-b75b-4036d91263fe.png">
+
+_In the menu the image will be have a max width and of top left aligned with hidden overflow_<br/>
 
 You can replace any assets on the web server by placing them in the `/sequenzia-web/public/` and they will be replaced at build time<br/>
 
-The site mascot is by default is Aak and can be changed by adding a transparent PNG to `/sequenzia-web/public/static/img/aak.png`<br/>
+The site mascot is by default is Aak and can be changed by adding a PNG to `/sequenzia-web/public/static/img/aak.png`<br/>
 The image will be injected during the build process of the web service.
 
 ```shell
