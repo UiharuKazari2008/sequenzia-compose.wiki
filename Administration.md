@@ -48,8 +48,34 @@ Classifications group together channels, Example being grouping all anime channe
       - `files` - Files List
       - `cards` - Card Layout
 * Delete Class `juzo seq layout class remove <Class ID>`
+## Channels
+Manage channel data
+* Return Channel Data in Attachment `juzo seq layout channel list`
+* Update Channel Data `juzo seq layout channel update <Channel ID> <Attribute> <Value>`
+  - You can mention the channel as the Channel ID, If its part of the main server you will need to copy its ID
+  - Accepted Attributes
+    - class: Class ID
+    - name: Channel Display Name (Spaces Accepted) - Sequenzia Only, Overrides Discords Channel Name
+    - title: Page Title Override (Spaces Accepted) - Sequenzia Only
+    - folder: Watch Folder on FileWorker Upload Directory (Spaces Accepted) - FileWorker Only
+    - read: Set Read Access Role (Mentioned Role/Role ID/Named Permission)
+      - You can mention the role, give the ID of the role, or the named permission
+    - write: Set Write Access Role (Mentioned Role/Role ID/Named Permission)
+      - You can mention the role, give the ID of the role, or the named permission
+    - manage: Set Manage Access Role (Mentioned Role/Role ID/Named Permission)
+      - You can mention the role, give the ID of the role, or the named permission
+    - notify: Notification Channel
+      - Any New Messages will result in a embed being posted here by the Framework Bot
+    - vcid: Virtual Channel ID (Number) - See Virtual Channels for details
+    - uri: Class URI Type (If left blank it will reset to its parent)
+      - `gallery` - Image Gallery
+      - `files` - Files List
+      - `cards` - Card Layout
+* Create New Parent Channel with Correct Persimmons `juzo seq layout channel create-parent [Server ID] <Parent Name>`
+  - Server ID is not required but if you need to create a parent in a another server put its ID before the name
+  - Spaces Accepted in Channel Name
 
-# Channels
+# Manual Configuration
 ## Create new parent
 1. Create the new parent in Discord
 2. Assign the permissions below, there is no need to add named permissions (they are just for assignment and mapping)
@@ -113,8 +139,7 @@ These permissions should be set for any parent/channel, Best practice is to set 
   - Everything else is not used or is written by discord and should not be updated
 5. Commit
 
-# Permissions
-## Setting up a new Role
+# Setting up a new named role
 1. Create the role in the "AuthWare Enabled" server you will be assigning it to users
   - This only needs to be done in AuthWare servers. There is no need to configure storage servers
 2. Open `discord_permissons` table from the [admin console](http://127.0.0.1:6080)
