@@ -10,6 +10,8 @@ Here are a list of actions that are automatically handled by the framework
   - New parents need to be configured or created by the create-parent command
 
 # Layout Commands
+![Untitled-1](https://user-images.githubusercontent.com/15165770/177029270-f0caeb4a-486c-4e31-95d6-6399946356ad.png)
+
 All these commands must be run from the `#console` channel in discord as a admin<br/>
 ## Super
 Superclasses are parents to classifications and are used as a way to group classifications, Example being grouping all image classes together
