@@ -172,12 +172,22 @@ These permissions should be set for any parent/channel, Best practice is to set 
 5. Set the role for the channels in `kanmi_channels`
 
 # Enable Telegram Login
-Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`
-## /common/config/user-config.json
+Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`<br/>
+**/common/config/user-config.json**
 ```json
   "telegram_secret" : "123456:ABCDEFG",
   "telegram_callback_url" : "https://seq.moe/telegram/callback",
   "telegram_bot_name" : "sequenzia_authware_bot",
+```
+
+# Toggle CDS Passport Checks
+By default any file stream requests (legacy server-assisted file recompilation) require a valid and logged in session, this is to prevent link sharing to external non-members. This can delay the response time of downloads and in the case that you are using Podcast URLs, this can break clients that are not going to wait for the login to complete with a static key.
+
+**Disabling CDS Passport Checks will effectivly mean that anyone with a URL can access a file no matter if they have rights to or are a member of the community**<br/>
+
+**/common/config/user-config.json**
+```json
+  "bypass_cds_check": true
 ```
 
 # Setup a External CORS Proxy
@@ -195,8 +205,77 @@ cd sequenzia-pipe
 npm install
 node index.js
 ```
-## /common/config/user-config.json
+**/common/config/user-config.json**
 ```json
   "proxy_host": "https://cdn.seq.moe"
 ```
 - Replace `https://cdn.seq.moe` with the URL to access the pipe on your reverse proxy
+
+# Installing Applications (juneAPP)
+Sequenzia is now adding support for application to expand its abilities outside of just a file manager and more to a full platform.
+
+## Type 0
+These Applications are just shortcuts to launch web sites and do not require any advanced work to implement<br/>
+To Setup a new shortcut, just add a new object to `web_applications`.
+
+**/common/config/user-config.json**
+```json
+  "web_applications": {
+    "seq_beta" : {
+      "name": "Seq Beta",
+      "icon": "fa-rectangle-code",
+      "read_roles" : [
+        "user"
+      ],
+      "url": "https://beta.seq.moe/",
+      "embedded": false
+    }
+  }
+```
+- Application ID: `seq_beta`
+  - Display Name
+  - Display Icon
+    - Favicon Pro Icon Class Name
+    - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
+  - Read Access Role
+    - Named Role to access this shortcut
+  - URL that will be launched
+  - `embedded: false` Indicates this is Type 0 and is does not comply with the juneAPP v1 Standard
+
+## Type 1
+Type 1 applications are "Proxied juneAPP"'s that are specifically built to provide data is a manner that Sequenzia can accept.<br/>
+To get started with development of a new PJA, please refer to [this example application](#).<br/>
+At this time ACR only has one PJA and that is the XM Manager application for Lizumi<br/>
+
+To Setup a new PJA, just add a new object to `web_applications`.
+
+**/common/config/user-config.json**
+```json
+  "web_applications": {
+    "radio_manager" : {
+      "name": "XM Manager",
+      "icon": "fa-radio-tuner",
+      "read_roles" : [
+        "admin"
+      ],
+      "url": "http://192.168.XXX.XX:3000",
+      "query": [["key", "XXXXXXXXXXXXXX"]],
+      "embedded": true
+    }
+  }
+```
+- Application ID: `radio_manager`
+  - Display Name
+  - Display Icon
+    - Favicon Pro Icon Class Name
+    - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
+  - Read Access Role
+    - Named Role to access this shortcut
+    - The Application will get user data encoded in its header containing profile and named roles
+  - URL to launch the application
+    - This is should typically be the base URL as the application should be handling the boot process
+  - A Array of URL Query comments that should be appended to all requests, Like API Keys
+  - `embedded: true` Indicates this is Type 1 and is will provide data according to the v1 standard
+
+## Type 2
+_Not Implemented Yet but will be extensions of the Sequenzia and will have root access to the core_
