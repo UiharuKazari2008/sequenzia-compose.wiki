@@ -9,6 +9,46 @@ Here are a list of actions that are automatically handled by the framework
 * New, Update, and Delete of channels
   - Settings are inherited from its parent only once
 
+# Layout Commands
+All these commands must be run from the `#console` channel in discord as a admin<br/>
+## Super
+Superclasses are parents to classifications and are used as a way to group classifications, Example being grouping all image classes together
+* List All Superclasses `juzo seq layout super list`
+* Create New Superclass `juzo seq layout super create <Super ID> <URI> <Position> <Name - Accepts Spaces>`
+  - Example: `juzo seq layout super create archive files 0 Archive Files`
+* Update Superclass `juzo seq layout super update <Super ID> <Attribute> <Value>`
+  - Accepted Attributes
+    - id: Superclass ID
+    - name: Superclass Name (Spaces Accepted)
+    - position: Superclass Position (Number)
+    - URI: Superclass URI Type
+      - `gallery` - Image Gallery
+      - `files` - Files List
+      - `cards` - Card Layout
+* Delete Superclass `juzo seq layout super remove <Super ID>`
+  - **Will All remove all classes associated with that superclass, please reassign them prior**
+## Classifications
+Classifications group together channels, Example being grouping all anime channels in the images super class
+* List All Classes `juzo seq layout class list`
+* Create New Class `juzo seq layout class create <Super ID> <Class ID> fa-<Favicon Icon> <Position> <Name - Accepts Spaces>`
+  - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
+  - Example: `juzo seq layout class create archive backups fa-briefcase 0 My Backups`
+* Update Class `juzo seq layout class update <Class ID> <Attribute> <Value>`
+  - Accepted Attributes
+    - id: Class ID
+    - super: Superclass ID
+    - icon: Favicon 6.1 Pro Icon CSS Class Name, Should always start with `fa-`
+      - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
+      - Click the icon in the search results to see the details dialog
+      - ![image](https://user-images.githubusercontent.com/15165770/177020978-2a2acad3-9ed4-4635-8669-d9e5e22e597a.png)
+    - name: Class Name (Spaces Accepted)
+    - position: Class Position (Number)
+    - URI: Class URI Type (If left blank it will reset to its parent)
+      - `gallery` - Image Gallery
+      - `files` - Files List
+      - `cards` - Card Layout
+* Delete Class `juzo seq layout class remove <Class ID>`
+
 # Channels
 ## Create new parent
 1. Create the new parent in Discord
@@ -72,25 +112,6 @@ These permissions should be set for any parent/channel, Best practice is to set 
   - `virtual_cid` is a virtual channel group ID that this channel is a member of
   - Everything else is not used or is written by discord and should not be updated
 5. Commit
-
-# Layout Commands
-All these commands must be run from the `#console` channel in discord as a admin<br/>
-## Super
-* List All Superclasses `juzo seq layout super list`
-* Create New Superclass `juzo seq layout super create <Super ID> <URI> <Position> <Name - Accepts Spaces>`
-  - Example: `juzo seq layout super create archive files 0 Archive Files`
-* Update Superclass `juzo seq layout super update <Super ID> <Attribute> <Value>`
-  - Accepted Attributes
-    - id: Superclass ID
-    - name: Superclass Name (Spaces Accepted)
-    - position: Superclass Position (Number)
-    - URI: Superclass URI Type
-      - `gallery` - Image Gallery
-      - `files` - Files List
-      - `cards` - Card Layout
-* Delete Superclass `juzo seq layout super remove <Super ID>`
-  - **Will All remove all classes associated with that superclass, please reassign them prior**
-
 
 # Permissions
 ## Setting up a new Role
