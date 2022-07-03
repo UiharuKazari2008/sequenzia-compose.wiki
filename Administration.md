@@ -77,11 +77,21 @@ Manage channel data
   - Server ID is not required but if you need to create a parent in a another server put its ID before the name
   - Spaces Accepted in Channel Name
 ## Virtual Channel Groups
-Virtual Channel Groups can be used to group together channels, VCG can group channels from multiple server's into one
+<img width="386" src="https://user-images.githubusercontent.com/15165770/177055250-e166d59f-c603-4232-b5b1-68054e8d09a1.png">
+<img width="386" src="https://user-images.githubusercontent.com/15165770/177055321-8eae4270-3a75-48d1-9ed9-72ebe3bb1a2e.png"><br/>
+Virtual Channel Groups can be used to group together channels, VCG can group channels from multiple server's into one<br/>
+
 * Examples
   - Simular channels
   - Merge channels that are cross-server
   - Large amounts to data that would be to difficult to move
+
+Visually it appears as a single channel but can be expanded to go to the individual channels.<br/>
+
+The path name will use virt_<VCID> `JZ1:/art/virt_100` but individual channels will use standard path names `JZ1:/art/werewolf-game`<br/>
+
+The full path is always displayed when accessing a individual channel<br/>
+![image](https://user-images.githubusercontent.com/15165770/177055425-63ac7f3d-e1d1-4e3a-9e03-d342529978ac.png)
 
 * List All Virtual Channel Groups `juzo seq virtual_channel list`
 * Update Virtual Channel Groups Data `juzo seq layout virtual_channel update <VCID> <Attribute> <Value>`
