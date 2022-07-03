@@ -77,6 +77,12 @@ Manage channel data
   - Server ID is not required but if you need to create a parent in a another server put its ID before the name
   - Spaces Accepted in Channel Name
 ## Virtual Channel Groups
+Virtual Channel Groups can be used to group together channels
+* Examples
+  - Simular channels
+  - Merge channels that are cross-server
+  - Large amounts to data that would be to difficult to move
+
 * List All Virtual Channel Groups `juzo seq virtual_channel list`
 * Update Virtual Channel Groups Data `juzo seq layout virtual_channel update <VCID> <Attribute> <Value>`
   - Accepted Attributes
@@ -92,6 +98,7 @@ Manage channel data
   - Spaces Accepted in Channel Name
 * Delete Virtual Channel Group `juzo seq layout virtual_channel remove <VCID>`
 ## Names Roles
+Named Roles are the actual roles that control what users to access from Sequenzia
 * List All Named Roles `juzo seq roles list`
 * Assign Name to Role `juzo seq roles assign <Role ID> <Name>`
   - You can mention the role or provide the role ID
