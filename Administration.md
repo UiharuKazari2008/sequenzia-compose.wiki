@@ -76,6 +76,21 @@ Manage channel data
 * Create New Parent Channel with Correct Persimmons `juzo seq layout channel create-parent [Server ID] <Parent Name>`
   - Server ID is not required but if you need to create a parent in a another server put its ID before the name
   - Spaces Accepted in Channel Name
+## Virtual Channel Groups
+* List All Virtual Channel Groups `juzo seq virtual_channel list`
+* Update Virtual Channel Groups Data `juzo seq layout virtual_channel update <VCID> <Attribute> <Value>`
+  - Accepted Attributes
+    - id: Virtual Channel ID
+    - name: Channel Display Name (Spaces Accepted)
+    - description: Channel Description (Spaces Accepted)
+    - uri: Class URI Type (If left blank it will reset to its parent)
+      - `gallery` - Image Gallery
+      - `files` - Files List
+      - `cards` - Card Layout
+* Create New Virtual Channel Group `juzo seq layout virtual_channel create <VCID> <Name>`
+  - VCID must be unique
+  - Spaces Accepted in Channel Name
+* Delete Class `juzo seq layout virtual_channel remove <VCID>`
 ## Names Roles
 * List All Named Roles `juzo seq roles list`
 * Assign Name to Role `juzo seq roles assign <Role ID> <Name>`
