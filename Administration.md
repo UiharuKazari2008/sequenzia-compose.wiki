@@ -5,9 +5,9 @@ Here are a list of actions that are automatically handled by the framework
 * User Profile Updates
 * New Roles are added to permissions table
 * Importing of new messages to database
-* Handles deleted messages from Discord and database
 * New, Update, and Delete of channels
   - Settings are inherited from its parent only once
+  - New parents need to be configured or created by the create-parent command
 
 # Layout Commands
 All these commands must be run from the `#console` channel in discord as a admin<br/>
