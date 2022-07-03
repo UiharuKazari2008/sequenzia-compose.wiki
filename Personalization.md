@@ -1,0 +1,63 @@
+<img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
+
+
+# Custom Logo
+<img src="https://user-images.githubusercontent.com/15165770/177031562-aa499709-93ed-49b4-af83-29d55a53071e.png" width="512" />
+
+**/common/config/user-config.json**
+```json
+  "login_logo_background": "https://cdn.discordapp.com/attachments/827315100998172693/895151683473113088/juzo1.png"
+```
+
+# Login Backgrounds
+**/common/config/user-config.json**
+```json
+  "login_image_overides": [
+    "https://cdn.discordapp.com/attachments/722558566350979100/722662391187243028/serial_experiments_lain_anime_hd-wallpaper-73115.jpg",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722662492056060015/some-waifu-43.png",
+    "https://cdn.discordapp.com/attachments/722558566350979100/797344614528974879/texture1.jpg",
+    "https://cdn.discordapp.com/attachments/722558566350979100/797344591614312458/galaxy-wallpapers-11.jpg",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722662194201886720/Orange-Anime-Waifu-43.png",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722662285721468978/Print.jpg",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722661798381223966/IMG_0549.PNG",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722660750463598623/architecture-building-ceiling-248921.jpg",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722659026076434482/1489261001446.jpg",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722649949267034182/00002_Great_Wave_off_Kanagawa2.jpg",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722649945131450458/00030_wallhaven-547289.png",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722649912004706394/00082_IMG_0239.JPG",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722649805012336640/00066_IMG_0236.JPG",
+    "https://cdn.discordapp.com/attachments/722558566350979100/722649647062974524/00042_876992d0e52d4a104363025986a85f33b8a02e1e_s2_n1.png"
+  ]
+```
+
+# Discord Server Join Link
+This is displayed at the bottom of login options to give someone the option to join your community server
+**/common/config/user-config.json**
+```json
+  "discord_join_link": "https://konpeki.gay",
+```
+
+# Custom Server Images
+To set custom images for server icons, create a new item in `server_avatar_overides` with the server ID as the key and the URL to the image as the value<br/>
+**/common/config/user-config.json**
+```json
+  "server_avatar_overides": {
+    "849858527375523870": "https://cdn.discordapp.com/attachments/827315100998172693/895151684991451166/juzo2.png"
+  }
+```
+
+# Set Administrator Information
+**/common/config/user-config.json**
+```json
+  "site_name": "Sequenzia",
+  "company_name": "Academy City Research",
+  "company_email": "sequenzia@acr.moe",
+  "support_lines" : [
+    "Discord: Yukimi Kazari#6650",
+    "Telegram: @YukimiKazari",
+    "Twitter: @YukimiKazari",
+    "Phone: +1 484 362 9855"
+  ]
+```
+
+
