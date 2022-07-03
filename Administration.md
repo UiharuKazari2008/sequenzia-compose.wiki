@@ -180,6 +180,13 @@ Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/te
   "telegram_bot_name" : "sequenzia_authware_bot",
 ```
 
+# Enable Weather API for Ambient Displays
+Get a free [Openweathermap API Key](https://home.openweathermap.org/api_keys)
+**/common/config/user-config.json**
+```json
+  "weather_key": "XXXXXX"
+```
+
 # Toggle CDS Passport Checks
 By default any file stream requests (legacy server-assisted file recompilation) require a valid and logged in session, this is to prevent link sharing to external non-members. This can delay the response time of downloads and in the case that you are using Podcast URLs, this can break clients that are not going to wait for the login to complete with a static key.
 
