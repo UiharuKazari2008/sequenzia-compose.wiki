@@ -78,5 +78,5 @@ You can replace any assets on the web server by placing them in the `/sequenzia-
 
 ```shell
 docker compose build --no-cache web
-docker compose restart web
+docker compose down && docker compose up
 ```
