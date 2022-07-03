@@ -179,3 +179,24 @@ Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/te
   "telegram_callback_url" : "https://seq.moe/telegram/callback",
   "telegram_bot_name" : "sequenzia_authware_bot",
 ```
+
+# Setup a External CORS Proxy
+The Sequenzia Pipe server can be used to provide a edge proxy for client requests to download parity files. This is because Discord CDN's CORS Policy does not allow non-origin requests and does not allow AJAX to download the files. Because of this, Sequenzia has to handle all requests for these downloads. Setting up a external pipe will free resources on the server as-well as provide faster downloads if your server is self hosted at home.
+
+In production this is setup on the reverse proxy host that already handles Sequenzia
+## Prerequisites
+* NodeJS
+* PM2 (or some way of running it as a deamon)
+
+## Install the server
+```shell
+git clone https://github.com/UiharuKazari2008/sequenzia-pipe
+cd sequenzia-pipe
+npm install
+node index.js
+```
+## /common/config/user-config.json
+```json
+  "proxy_host": "https://cdn.seq.moe"
+```
+- Replace `https://cdn.seq.moe` with the URL to access the pipe on your reverse proxy
