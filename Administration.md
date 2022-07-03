@@ -50,7 +50,7 @@ Classifications group together channels, Example being grouping all anime channe
 * Delete Class `juzo seq layout class remove <Class ID>`
 ## Channels
 Manage channel data
-* Return Channel Data in Attachment `juzo seq layout channel list`
+* List All Chanels `juzo seq layout channel list`
 * Update Channel Data `juzo seq layout channel update <Channel ID> <Attribute> <Value>`
   - You can mention the channel as the Channel ID, If its part of the main server you will need to copy its ID
   - Accepted Attributes
@@ -75,6 +75,7 @@ Manage channel data
   - Server ID is not required but if you need to create a parent in a another server put its ID before the name
   - Spaces Accepted in Channel Name
 ## Names Roles
+* List All Named Roles `juzo seq roles list`
 * Assign Name to Role `juzo seq roles assign <Role ID> <Name>`
   - You can mention the role or provide the role ID
   - Named Permission does not have to exists already
