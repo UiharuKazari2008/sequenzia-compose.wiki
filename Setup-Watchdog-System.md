@@ -64,3 +64,8 @@ Update `kanmi-watchdog/watchdog.config.json`
 - Discord_Alarm_Channel should be the ID of your critical channel
 - Discord_Warn_Channel should be the ID of your warnings channel
 
+# Build and Start
+```shell
+docker compose build --no-cache watchdog
+docker compose up 
+```
