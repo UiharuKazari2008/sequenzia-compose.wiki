@@ -358,7 +358,7 @@ Once you see AuthWare running (looks like above) you can `CTRL+C` to stop.<br/>
 
 ## Start the Server
 ```shell
-docker compose -f docker-compose.yaml -f docker-compose-manager.yaml up
+docker compose up
 ```
 * Add `-d` to the end to run in the background, but for now don't so you have easy access to logs
 
