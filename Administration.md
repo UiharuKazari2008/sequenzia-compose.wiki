@@ -9,6 +9,41 @@ Here are a list of actions that are automatically handled by the framework
   - Settings are inherited from its parent only once
   - New parents need to be configured or created by the create-parent command
 
+# Enable Insights Display
+<img width="531" alt="Screen Shot 2022-07-04 at 16 06 16" src="https://user-images.githubusercontent.com/15165770/177211909-8d8d4e1c-cffd-42db-9e78-5ccc6480cc4f.png">
+
+Request Framework to create a new insight element in the Homepage<br/>
+<img src="https://user-images.githubusercontent.com/15165770/177210395-00eb5464-2f6e-4e8a-86dc-59f691bedd10.png" width="600" /><br/>
+You should see a new message appear in Homepage, this will be updated every 5 minutes. This will report statues of:
+* Uptime (Shard Uptime aka Connection)
+* Managed Servers
+* Undelivered Messages
+  - Messages that failed to send to there destination and are waiting in the message queue
+  - If you enable the discord backed undelivered channel this will put them in discord for easy access
+* Number of Files and Total usage
+* Backup Sync Status and Pending Items per Host
+  - New row is added when a active backup is occurring and shows its status (reported)
+* I/O Engine Status
+  - Active Requests - Discord REST API Queue 
+  - Active Jobs - RabbitMQ Incoming Job Queue
+  - Registered Active Warning and Faults for Congested/Backlogged MQ
+* Disk Usage by Entity
+  - Requires the Kanmi Status System to be installed on host(s)
+  - Registered Active Warning and Faults for Low/Full Disks
+* Service Watchdog
+  - Requires the Watchdog to be configured
+  - Shows the status of watched entities
+  - Registered Active Warning and Faults for dead and restarted systems
+* Twitter CMS Flow Control Queue
+  - Requires Twitter CMS to be configured and account(s) with flow control enabled
+  - Shows Like, Retweet, LikeRT, Send actions that are in flow control
+  - Registered Active Warning and Faults for Under/Over Flow if enabled
+* Custom Image if set
+  - `Discord_Insights_Custom_Image_URL: {"default":"IMAGE URL HERE"}` in user-config.json
+* Each MQ that has more then 100 items in the Queue will show when necessary
+
+**Data is sourced from the database, but the enablement of insights is done in `common/persistent/discord/state` and must be moved to a new host**
+
 # Layout Commands
 ![Untitled-1](https://user-images.githubusercontent.com/15165770/177053365-2bef0883-215b-435a-9b65-0ef27424a09e.png)
 
