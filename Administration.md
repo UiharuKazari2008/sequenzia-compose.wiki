@@ -227,6 +227,17 @@ These permissions should be set for any parent/channel, Best practice is to set 
 5. Set the role for the channels in `kanmi_channels`
 </details>
 
+# Update Images
+To install a new base image or if you update the base config files or packages (not user-config.json)
+```shell
+docker build --no-cache -t kihara/across-base:latest ./base
+docker tag kihara/across-base:latest kihara/across-base:v20
+docker build --no-cache -t kihara/across-watchdog:latest ./kanmi-watchdog
+docker tag kihara/across-watchdog:latest kihara/across-watchdog:v20
+docker compose build --no-cache
+docker compose up
+```
+
 # Enable Telegram Login
 Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`<br/>
 **/common/config/user-config.json**
