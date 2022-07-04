@@ -243,7 +243,7 @@ These permissions should be set for the bot<br/>
 * Add the Bot to your Community Servers and Data Server
     * Open a new tab and add the bot to your new data storage server: `https://discord.com/oauth2/authorize?client_id=123456789012345678&scope=bot+applications.commands`<br/>
       - Replace `123456789012345678` with your Application ID<br/>
-    * Once Added to the Server, Assign the `🔐 Security Engine` Role: Server Settings > Roles > Framework > Add Members > Select the Bot<br/>
+    * Once Added to the Server, Assign the `🔐 Security Engine` Role: Server Settings > Roles > AuthWare > Add Members > Select the Bot<br/>
 <details>
   <summary>Example Image</summary>
 <img src="https://user-images.githubusercontent.com/15165770/176493671-18fe511d-2e7f-4d12-ae12-afa5199150e8.png" width="800" /><br/>
