@@ -69,3 +69,5 @@ Update `kanmi-watchdog/watchdog.config.json`
 docker compose build --no-cache watchdog
 docker compose up 
 ```
+After the system has booted you should see alerts in #warnings and the system status should now show the watchdog<br/>
+![image](https://user-images.githubusercontent.com/15165770/177071206-9851b0df-bffe-40df-b0ac-84c9b8618aa8.png)
