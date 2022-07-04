@@ -56,9 +56,9 @@ Update `common/config/watchdog.user-config.json`
 - Discord_Alarm_Channel should be the ID of your critical channel
 - Discord_Warn_Channel should be the ID of your warnings channel
 
-# Build and Start
+# Restart
 ```shell
-docker compose up 
+docker compose restart 
 ```
 After the system has booted you should see alerts in #warnings and the system status should now show the watchdog<br/>
 ![image](https://user-images.githubusercontent.com/15165770/177071206-9851b0df-bffe-40df-b0ac-84c9b8618aa8.png)
