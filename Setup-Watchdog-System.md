@@ -23,23 +23,15 @@ Update `common/config/user-config.env`
 ```env
 WATCHDOG_ENABLE_BOT='true'
 ```
-
-Update `kanmi-watchdog/config.json`
-```json
-  "Discord_Key": "YOUR BOT TOKEN",
-```
-- Set the bot token that you just created
-
 Update `common/config/user-config.json`
 ```json
-  "watchdog_host": "watchdog.kanmi.acr:7950",
-  "watchdog_id": "main",
+  "Watchdog_Key": "YOUR BOT TOKEN",
   "Watchdog_Host" : "watchdog.kanmi.acr:7950",
   "Watchdog_ID": "main",
 ```
-- There are 2 because kanmi and sequenzia uses 2 variants of property names
+- Set `Watchdog_Key` to the bot token that you just created
 
-Update `kanmi-watchdog/watchdog.config.json`
+Update `common/config/watchdog.user-config.json`
 ```json
 {
   "Discord_Alarm_Channel": "#critical channel in Control Center",
@@ -66,7 +58,6 @@ Update `kanmi-watchdog/watchdog.config.json`
 
 # Build and Start
 ```shell
-docker compose build --no-cache watchdog
 docker compose up 
 ```
 After the system has booted you should see alerts in #warnings and the system status should now show the watchdog<br/>
