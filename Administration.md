@@ -23,9 +23,7 @@ To install a new base image or if you update the base config files or packages (
 ```shell
 git pull
 docker build --no-cache -t kihara/across-base:latest ./base
-docker build --no-cache -t kihara/across-watchdog:latest ./kanmi-watchdog
 docker tag kihara/across-base:latest kihara/across-base:v20
-docker tag kihara/across-watchdog:latest kihara/across-watchdog:v20
 docker compose build --no-cache
 docker compose up -d
 docker system prune -f
