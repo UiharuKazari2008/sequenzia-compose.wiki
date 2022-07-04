@@ -10,8 +10,9 @@ Here are a list of actions that are automatically handled by the framework
   - New parents need to be configured or created by the create-parent command
 
 # Update
-To install a new base image or if you update the base config files or packages (not user-config.json)
+Update Sequenzia to the latest published version
 ```shell
+git pull
 docker compose build --no-cache
 docker compose up -d
 docker system prune -f
@@ -20,6 +21,7 @@ docker system prune -f
 # Rebuild
 To install a new base image or if you update the base config files or packages (not user-config.json)
 ```shell
+git pull
 docker build --no-cache -t kihara/across-base:latest ./base
 docker build --no-cache -t kihara/across-watchdog:latest ./kanmi-watchdog
 docker tag kihara/across-base:latest kihara/across-base:v20
