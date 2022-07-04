@@ -23,6 +23,13 @@ Framework Bot Token           :
 Home Server ID                : 
 ```
 
+# DOCKER DESKTOP USERS NOTICE
+Docker Desktop sets limits on disk usage and you must increase the "Disk Image Size" to a larger size.
+* When uploading large amounts of large files to the FileWorker it can flood the MQ and cause the system to run out of storage and possibly corrupt the volume
+  - If the volume becomes corrupted you will need to delete the volume `docker volume rm sequenzia-compose_mq_data`
+<img width="1459" alt="Screen Shot 2022-07-04 at 19 20 27" src="https://user-images.githubusercontent.com/15165770/177224767-1044ad20-5ec4-4c1d-bae5-4d21e4c9d0fa.png">
+
+
 # Setup a new Discord Server
 This will guide you on how to create a new server based on the included template<br/>
 <details>
