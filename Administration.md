@@ -59,7 +59,7 @@ You should see a new message appear in Homepage, this will be updated every 5 mi
   - Shows Like, Retweet, LikeRT, Send actions that are in flow control
   - Registered Active Warning and Faults for Under/Over Flow if enabled
 * Custom Image if set
-  - `Discord_Insights_Custom_Image_URL: {"default":"IMAGE URL HERE"}` in user-config.json
+  - user-config.json : `"Discord_Insights_Custom_Image_URL": { "default": "https://...." }`
 * Each MQ that has more then 100 items in the Queue will show when necessary
 
 **Data is sourced from the database, but the enablement of insights is done in `common/persistent/discord/state` and must be moved to a new host**
