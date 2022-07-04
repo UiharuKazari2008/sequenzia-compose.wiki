@@ -415,10 +415,9 @@ Upload some files and images to your server to ensure that there the FileWorker 
 * Browser for a files and click Upload
 * Now click `Gallery` or `Files` depending on if you uploaded a image or file
 
-# Update Base Image (Advanced)
+# Start in background
 To install a new base image or if you update the base config files (not user-config.json)
 ```shell
-docker build --no-cache -t kihara/across-base:latest ./base
-docker compose build --no-cache
-docker compose up
+docker compose up -d
+docker system prune -f
 ```
