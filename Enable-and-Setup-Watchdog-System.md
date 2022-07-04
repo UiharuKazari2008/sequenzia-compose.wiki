@@ -19,10 +19,6 @@ There is a built-in watchdog bot that can be used for alerts when systems are do
     * Once Added to the Server, Assign the `🧱 Modules` Role: Server Settings > Roles > Watchdog > Add Members > Select the Bot<br/>
 
 # Configuration
-Update `common/config/user-config.env`
-```env
-WATCHDOG_ENABLE_BOT='true'
-```
 Update `common/config/user-config.json`
 ```json
   "Watchdog_Key": "YOUR BOT TOKEN",
