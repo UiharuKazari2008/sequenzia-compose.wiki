@@ -275,24 +275,32 @@ By default any file stream requests (legacy server-assisted file recompilation) 
   "bypass_cds_check": true
 ```
 
-# Setup a External CORS Proxy
-The Sequenzia Pipe server can be used to provide a edge proxy for client requests to download parity files. This is because Discord CDN's CORS Policy does not allow non-origin requests and does not allow AJAX to download the files. Because of this, Sequenzia has to handle all requests for these downloads. Setting up a external pipe will free resources on the server as-well as provide faster downloads if your server is self hosted at home.
+# External CORS Proxy
+Sequenzia uses client-side dynamic file re-compilation to provide large files. Large files are broken into many parts and must be downloaded from discord, sadly discord does not allow cross origin requests... So sequenzia has an endpoint to proxy these requests. If you want to place this endpoint on the edge of your front end proxy this will massively improve download speed and times.
 
-In production this is setup on the reverse proxy host that already handles Sequenzia
-## Prerequisites
-* NodeJS
-* PM2 (or some way of running it as a deamon)
-
-## Install the server
-```shell
-git clone https://github.com/UiharuKazari2008/sequenzia-pipe
-cd sequenzia-pipe
-npm install
-node index.js
+Create a new site and use the following configuration. Please setup HTTPS once installed.
+```nginx
+server {
+  listen 80;
+  listen [::]:80;
+  
+  server_name cdn.seq.moe;
+  root /var/www/lantis.acr.moe;
+  location /attachments/ {
+    proxy_redirect off;
+    proxy_set_header origin cdn.discordapp.com;
+    proxy_buffering off;
+    proxy_connect_timeout 600;
+    proxy_send_timeout 60000;
+    proxy_read_timeout 600;
+    send_timeout 60000;
+    add_header 'Access-Control-Allow-Origin' '*';
+    proxy_pass https://cdn.discordapp.com; }
+}
 ```
 **/common/config/user-config.json**
 ```json
-  "proxy_host": "https://cdn.seq.moe"
+  "proxy_host": "http://cdn.seq.moe"
 ```
 - Replace `https://cdn.seq.moe` with the URL to access the pipe on your reverse proxy
 
