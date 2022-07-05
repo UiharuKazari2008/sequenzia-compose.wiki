@@ -12,20 +12,20 @@ Here are a list of actions that are automatically handled by the framework
 # Update
 Update Sequenzia to the latest published version
 ```shell
-git pull
-docker compose build --no-cache
-docker compose up -d
+git pull &&
+docker compose build --no-cache &&
+docker compose up -d &&
 docker system prune -f
 ```
 
-# Rebuild
+# Full Rebuild
 To install a new base image or if you update the base config files or packages (not user-config.json)
 ```shell
-git pull
-docker build --no-cache -t kihara/across-base:latest ./base
-docker tag kihara/across-base:latest kihara/across-base:v20
-docker compose build --no-cache
-docker compose up -d
+git pull &&
+docker build --no-cache -t kihara/across-base:latest ./base &&
+docker tag kihara/across-base:latest kihara/across-base:v20 &&
+docker compose build --no-cache &&
+docker compose up -d &&
 docker system prune -f
 ```
 
