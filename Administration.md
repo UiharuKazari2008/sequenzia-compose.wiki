@@ -131,6 +131,8 @@ Manage channel data
       - `gallery` - Image Gallery
       - `files` - Files List
       - `cards` - Card Layout
+    - autofetch: Automatically download files once uploaded to channel
+      - Accept "true" or "false"
 * Create New Parent Channel with Correct Persimmons `juzo seq layout channel create-parent [Server ID] <Parent Name>`
   - Server ID is not required but if you need to create a parent in a another server put its ID before the name
   - Spaces Accepted in Channel Name
