@@ -118,6 +118,8 @@ Manage channel data
     - name: Channel Display Name (Spaces Accepted) - Sequenzia Only, Overrides Discords Channel Name
     - title: Page Title Override (Spaces Accepted) - Sequenzia Only
     - folder: Watch Folder on FileWorker Upload Directory (Spaces Accepted) - FileWorker Only
+    - media_group: Assigned Media Group Library - Requires IntelliDex
+      - Requires media library to be configured
     - read: Set Read Access Role (Mentioned Role/Role ID/Named Permission)
       - You can mention the role, give the ID of the role, or the named permission
     - write: Set Write Access Role (Mentioned Role/Role ID/Named Permission)
@@ -250,6 +252,37 @@ These permissions should be set for any parent/channel, Best practice is to set 
 4. Commit
 5. Set the role for the channels in `kanmi_channels`
 </details>
+
+# Media Libraries
+Media Libraries are a new feature to provide a way to access and browse tv and movies that are stored in JuneFS<br/>
+This is now the new home of the Kongou Media Project<br/>
+![kongoumedialogo-wide](https://user-images.githubusercontent.com/15165770/178427447-05859fe8-7b0b-4dc4-ab29-0cdba75429f0.png)
+
+## Configuration Commands
+**Before you being to configure media libraries, please ensure your file names are like bellow:**<br/>
+* <SHOW NAME > - ##
+* <SHOW NAME > - S##E##
+* <SHOW NAME > - ##x##
+IntelliDex must be running in order to get metadata for media<br/>
+
+Manage Media Groups
+* List All Media Groups `juzo seq library media_group list`
+* Create New Class `juzo seq library media_group create <Group> fa-<Favicon Icon> <Type> <Name - Accepts Spaces>`
+  - Media Library Types
+      - `series` - TV Series
+      - `movie` - Movies
+  - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
+  - Example: `juzo seq library media_group create anime fa-tv series Anime`
+* Update Media Group Data `juzo seq library media_group update <Group> <Attribute> <Value>`
+  - Accepted Attributes
+    - name: Library Display Name (Spaces Accepted)
+    - icon: Favicon 6.1 Pro Icon CSS Class Name, Should always start with `fa-`
+      - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
+    - type: Media Library Type
+      - `series` - TV Series
+      - `movie` - Movies
+    - description: Library Description (Spaces Accepted)
+* Delete Media Group `juzo seq library media_group remove <Group>`
 
 # Enable Telegram Login
 Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`<br/>
