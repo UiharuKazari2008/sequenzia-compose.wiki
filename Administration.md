@@ -256,7 +256,9 @@ These permissions should be set for any parent/channel, Best practice is to set 
 # Media Libraries
 Media Libraries are a new feature to provide a way to access and browse tv and movies that are stored in JuneFS<br/>
 This is now the new home of the Kongou Media Project<br/>
-![kongoumedialogo-wide](https://user-images.githubusercontent.com/15165770/178427447-05859fe8-7b0b-4dc4-ab29-0cdba75429f0.png)
+![kongoumedialogo-wide](https://user-images.githubusercontent.com/15165770/178427447-05859fe8-7b0b-4dc4-ab29-0cdba75429f0.png)<br/>
+![image](https://user-images.githubusercontent.com/15165770/178428063-0f472f39-b911-43c4-969e-42f4fd771eda.png)<br/>
+![image](https://user-images.githubusercontent.com/15165770/178428252-1bc2548a-35de-4a74-a1c9-e959ff746541.png)<br/>
 
 ## Configuration Commands
 **Before you being to configure media libraries, please ensure your file names are like bellow:**<br/>
