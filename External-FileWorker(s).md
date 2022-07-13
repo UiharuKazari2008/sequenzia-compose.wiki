@@ -18,7 +18,7 @@ cd sequenzia-compose
 ```
 or manually download the files:
 1. [Download this projects files](https://github.com/UiharuKazari2008/sequenzia-compose/archive/refs/heads/main.zip) and extract them in a place you will be keeping them. Example: Your Documents folder or your home folder.
-  - **ANYWHERE BUT YOUR DOWNLOADS FOLDER, DO NOT JUST UNZIP IT AND KEEP IT IN YOUR DOWNLOADS FOLDER**
+  - **ANYWHERE BUT YOUR DOWNLOADS FOLDER, DO NOT JUST UNZIP IT AND RUN IT IN YOUR DOWNLOADS FOLDER**
 2. Open a terminal (or PowerShell) and go to the directory
 
 # Create Setup Configuration File
