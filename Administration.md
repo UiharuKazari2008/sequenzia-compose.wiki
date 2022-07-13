@@ -316,6 +316,10 @@ Get a free [Openweathermap API Key](https://home.openweathermap.org/api_keys)
 ```json
   "weather_key": "XXXXXX"
 ```
+# Delayed FileWorker Uploads
+If the FileWorker is onboarding files before they have written to disk, or want to prevent an upload immediately you can prefix the filename with `HOLD-` to prevent any processing<br/>
+<img width="800" src="https://user-images.githubusercontent.com/15165770/178738244-97701c94-5b31-45fe-a21d-c0801033bd3d.png"><br/>
+
 
 # Toggle CDS Passport Checks
 By default any file stream requests (legacy server-assisted file recompilation) require a valid and logged in session, this is to prevent link sharing to external non-members. This can delay the response time of downloads and in the case that you are using Podcast URLs, this can break clients that are not going to wait for the login to complete with a static key.
