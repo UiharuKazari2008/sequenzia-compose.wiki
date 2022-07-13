@@ -22,9 +22,11 @@ or manually download the files:
 2. Open a terminal (or PowerShell) and go to the directory
 
 # Create Setup Configuration File
-Create a blank config file in `common/config/user-config.json`
+Create a config file in `common/config/user-config.json`
 ```json
-{}
+{
+  "PickupFolder": false
+}
 ```
 and update the environment file `common/config/user-config.env`
 ```env
