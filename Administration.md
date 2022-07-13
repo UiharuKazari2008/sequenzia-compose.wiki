@@ -70,7 +70,7 @@ You should see a new message appear in Homepage, this will be updated every 5 mi
 ![Untitled-1](https://user-images.githubusercontent.com/15165770/177053365-2bef0883-215b-435a-9b65-0ef27424a09e.png)
 
 All these commands must be run from the `#console` channel in discord as a admin<br/>
-## Super
+## Superclasses
 Superclasses are parents to classifications and are used as a way to group classifications, Example being grouping all image classes together
 * List All Superclasses `juzo seq layout super list`
 * Create New Superclass `juzo seq layout super create <Super ID> <URI> <Position> <Name - Accepts Spaces>`
@@ -153,7 +153,7 @@ Visually it appears as a single channel but can be expanded to go to the individ
 The path name will use virt_<VCID> `JZ1:/art/virt_100` but individual channels will use standard path names `JZ1:/art/werewolf-game`<br/>
 
 The full path is always displayed when accessing a individual channel<br/>
-![image](https://user-images.githubusercontent.com/15165770/177055425-63ac7f3d-e1d1-4e3a-9e03-d342529978ac.png)
+<img width="800" src="https://user-images.githubusercontent.com/15165770/177055425-63ac7f3d-e1d1-4e3a-9e03-d342529978ac.png"><br/>
 
 * List All Virtual Channel Groups `juzo seq virtual_channel list`
 * Update Virtual Channel Groups Data `juzo seq layout virtual_channel update <VCID> <Attribute> <Value>`
@@ -169,7 +169,8 @@ The full path is always displayed when accessing a individual channel<br/>
   - VCID must be unique
   - Spaces Accepted in Channel Name
 * Delete Virtual Channel Group `juzo seq layout virtual_channel remove <VCID>`
-## Names Roles
+
+## Names Roles / Permissions
 Named Roles are the actual roles that control what users to access from Sequenzia
 * List All Named Roles `juzo seq roles list`
 * Assign Name to Role `juzo seq roles assign <Role ID> <Name>`
@@ -254,20 +255,28 @@ These permissions should be set for any parent/channel, Best practice is to set 
 </details>
 
 # Media Libraries
+<img src="https://user-images.githubusercontent.com/15165770/178427447-05859fe8-7b0b-4dc4-ab29-0cdba75429f0.png" width="320" /><br/>
 Media Libraries are a new feature to provide a way to access and browse tv and movies that are stored in JuneFS<br/>
 This is now the new home of the Kongou Media Project<br/>
-![kongoumedialogo-wide](https://user-images.githubusercontent.com/15165770/178427447-05859fe8-7b0b-4dc4-ab29-0cdba75429f0.png)<br/>
-![image](https://user-images.githubusercontent.com/15165770/178428063-0f472f39-b911-43c4-969e-42f4fd771eda.png)<br/>
-![image](https://user-images.githubusercontent.com/15165770/178428252-1bc2548a-35de-4a74-a1c9-e959ff746541.png)<br/>
+<img width="800" src="https://user-images.githubusercontent.com/15165770/178428063-0f472f39-b911-43c4-969e-42f4fd771eda.png"><br/>
+<img width="800" src="https://user-images.githubusercontent.com/15165770/178428252-1bc2548a-35de-4a74-a1c9-e959ff746541.png">
+
+## Metadata Guidelines
+**IntelliDex must be running in order to get metadata for media**<br/>
+Metadata is searched from The Movie DB and uses the filenames as a search string and episode identifier.<br/>
+**Before you being to configure media libraries, please ensure your file names are like bellow:**<br/>
+* SHOW NAME - ##
+* SHOW NAME - S##E##
+* SHOW NAME - ##x##
+
+If a series is incorrectly identified you can search the name of the series and get its ID from the URL like so:<br/>
+![image](https://user-images.githubusercontent.com/15165770/178732127-b8e483b1-697e-47d6-9355-b526e36bade8.png)<br/>
+
+You then check the IntelliDex console to see what the search query was and use the `juzo seq library show_map create <Show ID> <search string>`<br/>
+Search String will always be lowercase<br/>
 
 ## Configuration Commands
-**Before you being to configure media libraries, please ensure your file names are like bellow:**<br/>
-* <SHOW NAME > - ##
-* <SHOW NAME > - S##E##
-* <SHOW NAME > - ##x##
-IntelliDex must be running in order to get metadata for media<br/>
-
-Manage Media Groups
+### Manage Media Groups
 * List All Media Groups `juzo seq library media_group list`
 * Create New Class `juzo seq library media_group create <Group> fa-<Favicon Icon> <Type> <Name - Accepts Spaces>`
   - Media Library Types
@@ -285,6 +294,12 @@ Manage Media Groups
       - `movie` - Movies
     - description: Library Description (Spaces Accepted)
 * Delete Media Group `juzo seq library media_group remove <Group>`
+
+### Metedata Maps
+* List All Manual Maps `juzo seq library show_map list`
+* Crate Manual Map `juzo seq library show_map create <Show ID> <search string - Spaces Accepted>`
+  - Search Strings are always lowercase
+*  Delete Manual Map `juzo seq library show_map remove <search string - Spaces Accepted>`
 
 # Enable Telegram Login
 Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`<br/>
