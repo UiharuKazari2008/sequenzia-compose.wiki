@@ -34,10 +34,12 @@ SYSTEM_NAME='DOCKER-B'
 DATABASE_HOST='192.168.100.14'
 MQ_HOST='192.168.100.14'
 WAIT_HOSTS='192.168.100.14:3306, 192.168.100.14:5672'
+CHOKIDAR_USEPOLLING=false
 ```
 * `SYSTEM_NAME` should be unique among hosts
 * `DATABASE_HOST` and `MQ_HOST` should be the IP address of the host
 * `WAIT_HOSTS` should contain the IP Address of the host, do not change the ports
+* **Windows Users** change `CHOKIDAR_USEPOLLING` to true
 * Set usernames and password to the correct values if you did not use the defaults
 
 # Start the FileWorker
