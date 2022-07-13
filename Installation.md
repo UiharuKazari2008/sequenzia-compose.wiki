@@ -328,7 +328,12 @@ Replace the values with the values you have copied during the above steps:
 * discord_id - The AuthWare OAuth Client ID
 * discord_secret - The AuthWare OAuth Client Secret
 * cookie_secret - Set some random string to salt your cookies
-<b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b>
+<b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b><br/>
+
+**Windows users must update `common/config/user-config.env` to allow polling mode**
+```env
+CHOKIDAR_USEPOLLING=true
+```
 
 # Initialize the server
 Update `common/config/setup-authware.env`
