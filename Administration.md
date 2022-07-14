@@ -262,23 +262,30 @@ This is now the new home of the Kongou Media Project<br/>
 <img width="800" src="https://user-images.githubusercontent.com/15165770/178428252-1bc2548a-35de-4a74-a1c9-e959ff746541.png">
 
 ## Metadata Guidelines
-**IntelliDex must be running in order to get metadata for media**<br/>
-Metadata is searched from The Movie DB and uses the filenames as a search string and episode identifier.<br/>
-**Before you being to configure media libraries, please ensure your file names are like bellow:**<br/>
-* SHOW NAME - ##
-* SHOW NAME - S##E##
-* SHOW NAME - ##x##
+**IntelliDex must be running in order to get metadata for media (Docker Compose has it enabled by default)**<br/>
+Metadata is searched from [The Movie DB](https://www.themoviedb.org/) and uses the filenames as a search string and episode identifier.<br/>
 
-If a series is incorrectly identified you can search the name of the series and get its ID from the URL like so:<br/>
+Its good practice to search for the show on the movie database first to determine how you should name your files and if the name will link to the series or movie, Typically the English name should always be used.<br/>
+
+**Before you being to configure media libraries, please ensure your file names are like so:**<br/>
+* SHOW NAME - ## - Extra Text.mp4
+* SHOW NAME - S##E## - Extra Text.mp4
+* SHOW NAME - ##x## - Extra Text.mp4
+
+Use a tool such as [Xnview](https://www.xnview.com/en/xnview/) to rename files with a template.<br/>
+
+## Search Match Correction
+If a series is incorrectly identified, you can search the name of the series and get its ID from the URL like so:<br/>
 ![image](https://user-images.githubusercontent.com/15165770/178732127-b8e483b1-697e-47d6-9355-b526e36bade8.png)<br/>
 
 You then check the IntelliDex console to see what the search query was and use the `juzo seq library show_map create <Show ID> <search string>`<br/>
 Search String will always be lowercase<br/>
 
 ## Configuration Commands
+Typical Proccess to make a new group: Create New Media Group > Update Channel "media_group" attribute to the group name > Restart IDEX (Or Wait)
 ### Manage Media Groups
 * List All Media Groups `juzo seq library media_group list`
-* Create New Class `juzo seq library media_group create <Group> fa-<Favicon Icon> <Type> <Name - Accepts Spaces>`
+* Create New Media Group `juzo seq library media_group create <Group> fa-<Favicon Icon> <Type> <Name - Accepts Spaces>`
   - Media Library Types
       - `series` - TV Series
       - `movie` - Movies
