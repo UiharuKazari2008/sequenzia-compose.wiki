@@ -281,6 +281,12 @@ If a series is incorrectly identified, you can search the name of the series and
 You then check the IntelliDex console to see what the search query was and use the `juzo seq library show_map create <Show ID> <search string>`<br/>
 Search String will always be lowercase<br/>
 
+## Encoding Guidelines
+Videos must be encoded and encapsulated in a format that most web browsers can handle (In a later version of the FileWorker it will be able to automatically do the encoding for you.)<br/>
+[Supported formats can be found here](https://www.chromium.org/audio-video/)<br/>
+![image](https://user-images.githubusercontent.com/15165770/179047468-e24ac86a-64cc-499b-b025-a322fe91ef6e.png)<br/>
+
+
 ## Configuration Commands
 Typical Proccess to make a new group: Create New Media Group > Update Channel "media_group" attribute to the group name > Restart IDEX (Or Wait)
 ### Manage Media Groups
