@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
+5-<img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
 # Automated Actions
 Here are a list of actions that are automatically handled by the framework
@@ -290,14 +290,14 @@ Videos must be encoded and encapsulated in a format that most web browsers can h
 ## Configuration Commands
 Typical Proccess to make a new group: Create New Media Group > Update Channel "media_group" attribute to the group name > Restart IDEX (Or Wait)
 ### Manage Media Groups
-* List All Media Groups `juzo seq library media_group list`
-* Create New Media Group `juzo seq library media_group create <Group> fa-<Favicon Icon> <Type> <Name - Accepts Spaces>`
+* List All Media Groups `juzo seq library group list`
+* Create New Media Group `juzo seq library group create <Group> fa-<Favicon Icon> <Type> <Name - Accepts Spaces>`
   - Media Library Types
       - `series` - TV Series
       - `movie` - Movies
   - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
-  - Example: `juzo seq library media_group create anime fa-tv series Anime`
-* Update Media Group Data `juzo seq library media_group update <Group> <Attribute> <Value>`
+  - Example: `juzo seq library group create anime fa-tv series Anime`
+* Update Media Group Data `juzo seq library group update <Group> <Attribute> <Value>`
   - Accepted Attributes
     - name: Library Display Name (Spaces Accepted)
     - icon: Favicon 6.1 Pro Icon CSS Class Name, Should always start with `fa-`
@@ -306,13 +306,22 @@ Typical Proccess to make a new group: Create New Media Group > Update Channel "m
       - `series` - TV Series
       - `movie` - Movies
     - description: Library Description (Spaces Accepted)
-* Delete Media Group `juzo seq library media_group remove <Group>`
+* Delete Media Group `juzo seq library group remove <Group>`
+
+### Show / Movie Settings
+* List All Shows `juzo seq library show list`
+* Update Show `juzo seq library show update <Group> <Attribute> <Value>`
+  - Accepted Attributes
+    - nsfw: Mark as Uncensored (True or False)
+    - subtitled: Mark as Subtitled or Non-Native Language
+    - poster: Replace the poster image (Discord CDN Partial URL - Remove "https://media.discordapp.net/attachments/" fro mthe URL)
+    - background: Replace the background image (Discord CDN Partial URL - Remove "https://media.discordapp.net/attachments/" fro mthe URL)
 
 ### Metedata Maps
-* List All Manual Maps `juzo seq library show_map list`
-* Crate Manual Map `juzo seq library show_map create <Show ID> <search string - Spaces Accepted>`
+* List All Manual Maps `juzo seq library map list`
+* Crate Manual Map `juzo seq library map create <Show ID> <search string - Spaces Accepted>`
   - Search Strings are always lowercase
-*  Delete Manual Map `juzo seq library show_map remove <search string - Spaces Accepted>`
+*  Delete Manual Map `juzo seq library map remove <search string - Spaces Accepted>`
 
 # Enable Telegram Login
 Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`<br/>
