@@ -1,4 +1,5 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
+**READ THE FUCKING MANUAL**
 
 # Automated Actions
 Here are a list of actions that are automatically handled by the framework
@@ -302,6 +303,7 @@ Typical Proccess to make a new group: Create New Media Group > Update Channel "m
     - name: Library Display Name (Spaces Accepted)
     - icon: Favicon 6.1 Pro Icon CSS Class Name, Should always start with `fa-`
       - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
+    - nsfw: Should include Adult content in searches (true or false)
     - type: Media Library Type
       - `series` - TV Series
       - `movie` - Movies
@@ -310,6 +312,7 @@ Typical Proccess to make a new group: Create New Media Group > Update Channel "m
 
 ### Show / Movie Settings
 * List All Shows `juzo seq library show list`
+* Retry Search `juzo seq library show retry <Search>`
 * Update Show `juzo seq library show update <Group> <Attribute> <Value>`
   - Accepted Attributes
     - nsfw: Mark as Uncensored (True or False)
