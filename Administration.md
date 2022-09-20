@@ -287,6 +287,14 @@ Videos must be encoded and encapsulated in a format that most web browsers can h
 [Supported formats can be found here](https://www.chromium.org/audio-video/)<br/>
 ![image](https://user-images.githubusercontent.com/15165770/179047468-e24ac86a-64cc-499b-b025-a322fe91ef6e.png)<br/>
 
+### 4K Video Playback
+KMS has theoretical support for UHD Playback and has not been tested, The main limitation is the non-standardizing of any codec across platforms.
+* HEVC only works on Apple and bleeding edge PC with Chrome so is pretty much off the table
+* AV1 is supported pretty well except for mobile
+* VP9 is a Google Codec that has wide support but does not have a wide support for encoding and requires specific software to do the encoding
+* AVC is universal, but the file sizes would be impractical
+
+So, if 4K is your goal then pick a platform that you're going to support or only offer downloads to content. but at this time not much development time will be allotted to UHD as KMS is not the main part of Sequenzia nor do I have content that requires UHD playback.
 
 ## Configuration Commands
 Typical Proccess to make a new group: Create New Media Group > Update Channel "media_group" attribute to the group name > Restart IDEX (Or Wait)
