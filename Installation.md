@@ -385,7 +385,7 @@ Once you see AuthWare running (looks like above) you can `CTRL+C` to stop.<br/>
 ```shell
 ./sequenzia start
 ```
-to view logs run `./sequenzia logs
+to view logs run `./sequenzia logs`
 
 ## Upload your first content
 Upload some files and images to your server to ensure that there the FileWorker can access and upload data via the Framework as well and write data to the database.
