@@ -411,16 +411,38 @@ server {
   
   server_name cdn.seq.moe;
   root /var/www/lantis.acr.moe;
-  location /attachments/ {
-    proxy_redirect off;
-    proxy_set_header origin cdn.discordapp.com;
-    proxy_buffering off;
-    proxy_connect_timeout 600;
-    proxy_send_timeout 60000;
-    proxy_read_timeout 600;
-    send_timeout 60000;
-    add_header 'Access-Control-Allow-Origin' '*';
-    proxy_pass https://cdn.discordapp.com; }
+  location /attachments {
+        proxy_set_header origin cdn.discordapp.com;
+        proxy_buffering off;
+        proxy_connect_timeout 600;
+        proxy_send_timeout 60000;
+        proxy_read_timeout 600;
+        send_timeout 60000;
+        add_header 'Access-Control-Allow-Origin' '*';
+        proxy_hide_header Content-Disposition;
+        proxy_pass https://cdn.discordapp.com/attachments; }
+
+    location /full_attachments {
+        proxy_set_header origin cdn.discordapp.com;
+        proxy_buffering off;
+        proxy_connect_timeout 600;
+        proxy_send_timeout 60000;
+        proxy_read_timeout 600;
+        send_timeout 60000;
+        add_header 'Access-Control-Allow-Origin' '*';
+        proxy_hide_header Content-Disposition;
+        proxy_pass https://cdn.discordapp.com/attachments; }
+
+    location /media_attachments {
+        proxy_set_header origin media.discordapp.net;
+        proxy_buffering off;
+        proxy_connect_timeout 600;
+        proxy_send_timeout 60000;
+        proxy_read_timeout 600;
+        send_timeout 60000;
+        add_header 'Access-Control-Allow-Origin' '*';
+        proxy_hide_header Content-Disposition;
+        proxy_pass https://media.discordapp.net/attachments; }
 }
 ```
 **/common/config/user-config.json**
