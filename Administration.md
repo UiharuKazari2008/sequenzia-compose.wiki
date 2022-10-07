@@ -32,6 +32,17 @@ docker compose up -d &&
 docker system prune -f
 ```
 
+# Releasing new version from Prerelease to Production
+```shell
+# This should be ran from the production or current active development hosts internal or external SQL Server
+mysqldump --lock-tables=false --single-transaction=true --no-data -u 'backupUser' -p'Password' kanmi_system > base_v20.sql
+```
+* Download the base_v20.sql and compare to Git version in IntelliJ
+* Remove All Views and replicate the initialization lines from the last base SQL file.
+* Check for any new columns or major updates that need to be placed in the compliance file
+
+
+
 # Enable Insights Display
 <img width="531" alt="Screen Shot 2022-07-04 at 16 06 16" src="https://user-images.githubusercontent.com/15165770/177211909-8d8d4e1c-cffd-42db-9e78-5ccc6480cc4f.png">
 
