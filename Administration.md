@@ -10,13 +10,44 @@ Here are a list of actions that are automatically handled by the framework
   - Settings are inherited from its parent only once
   - New parents need to be configured or created by the create-parent command
 
-# Update
+# Service Manager Commands
+## Start, Stop, Restart
+You can start, stop, or restart the services using:
+```shell
+./sequenzia start
+./sequenzia stop
+./sequenzia restart
+./sequenzia reinit
+```
+'reinit' is the same as stop start as it brings everything down and restarts
+### Specific operation modes
+You can use shorthand options to start specific configurations `./sequenzia start <name>`:
+* test-core - Only Database, MQ, AuthWare, and Framework inline for setup and testing
+* test - All Elements but inline for testing
+* core - Only Database, MQ, AuthWare, and Framework
+* core-external - Same as core but opens exposes database and mq ports
+* external - Default with exposed ports
+* uploader - Only Framework and FileWorker
+  - Please refer to "Multiple Uploaders" page for usage of this mode
+* samba - Adds a Samba File Server to the Upload directorys
+* noproxy - Do not add the local HTTPS Nginx Proxy Server
+"test" and "test-core" are only available for start and "noproxy" is not needed for stop
+## Update
 Update Sequenzia to the latest published version
 ```shell
 ./sequenzia update
 ```
-
-# Rebuild
+## Logs
+```shell
+./sequenzia logs
+```
+Prints the live logs from the server
+## Generate new self-signed certificates
+Required every 365 Days sense installation (Blame Apple)
+```shell
+./sequenzia certgen
+```
+## Rebuild
 To install a new base image or if you update the base config files or packages (not user-config.json)
 ```shell
 ./sequenzia fbuild
@@ -24,6 +55,11 @@ To install a new base image or if you update the base config files or packages (
 To only rebuild a module run where `web` is the name of the module
 ```shell
 ./sequenzia build web
+```
+## Backup and Upload
+You can backup and upload the database using (System must be operational when doing uploads)
+```shell
+./sequenzia upload
 ```
 
 # Releasing new version from Prerelease to Production
