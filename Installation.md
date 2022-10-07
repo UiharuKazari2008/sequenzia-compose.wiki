@@ -446,6 +446,7 @@ Upload some files and images to your server to ensure that there the FileWorker 
 ## Accessing via HTTPS
 **You will need to get a real SSL certificate using Certbot or use a frontend reverse proxy to access Sequenzia via HTTPS**<br/>
 * In a browser go to [https://localhost](https://localhost)
+  - If you get an "NET::ERR_CERT_INVALID" error on Mac OS, You must click "Advanced" and type "thisisunsafe" exactly
 * Click `Login with Discord`
   - If you want to bypass authentication use `https://localhost/discord/impersonate/YOUR_USER_ID`
 * Login with your Discord Account
