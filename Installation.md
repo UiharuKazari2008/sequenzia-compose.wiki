@@ -228,6 +228,8 @@ These permissions should be set for the bot<br/>
     * Copy the Client ID and Click `Reset Secret` and Copy the Client Secret to a notepad   
     * Add Redirect
       - http://localhost:3000/discord/callback
+      - http://localhost/discord/callback
+      - https://localhost/discord/callback
       - For external access, you will need to read the section at the end of the readme
     * Save
 <details>
@@ -383,6 +385,7 @@ Once you see AuthWare running (looks like above) you can `CTRL+C` to stop.<br/>
 
 ## Start the Server
 ```shell
+./sequenzia certgen
 ./sequenzia start
 ```
 to view logs run `./sequenzia logs`
@@ -439,3 +442,10 @@ Upload some files and images to your server to ensure that there the FileWorker 
 * Choose a location, like Tripcode
 * Browser for a files and click Upload
 * Now click `Gallery` or `Files` depending on if you uploaded a image or file
+
+## Accessing via HTTPS
+**You will need to get a real SSL certificate using Certbot or use a frontend reverse proxy to access Sequenzia via HTTPS**<br/>
+* In a browser go to [https://localhost](https://localhost)
+* Click `Login with Discord`
+  - If you want to bypass authentication use `https://localhost/discord/impersonate/YOUR_USER_ID`
+* Login with your Discord Account
