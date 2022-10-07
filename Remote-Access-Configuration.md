@@ -5,15 +5,11 @@ If you are planning on accessing the server from outside the home or on your loc
 # Configuration Files
 ## /common/config/user-config.json
 ```json
-  "base_url": "http://127.0.0.1:3000/",
+  "base_url": "https://example.tokyo/",
   "enable_impersonation": false,
-  "use_secure_cookie": false
+  "use_secure_cookie": true
 ```
-* Replace `127.0.0.1` with your IP/Hostname/FQDN/Domain Name
-* If you plan on putting this behind a HTTPS Reverse Proxy
-  - Replace `http` with `https`
-  - Remove`:3000` 
-  - Set `"use_secure_cookie": true`
+* Replace `example.tokyo` with your IP/Hostname/FQDN/Domain Name
 * **Set enable_impersonation to false if your server will accessible outside your home network**
   - Failure todo so will allow anyone that knows your public discord ID to login as your account
 
@@ -30,7 +26,9 @@ You also need to update the OAuth2 Redirects
 
 # Update
 ```shell
-docker compose restart
+./sequenzia stop
+./sequenzia start
 ```
+**If you are using a reverse proxy externally, use `./sequenzia start noproxy` for now on**<br/>
 
 You should now be able to access the host and login correctly
