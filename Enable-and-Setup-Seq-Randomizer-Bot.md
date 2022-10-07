@@ -2,6 +2,9 @@
 
 Sequenzia Randomizer is a Discord bot that will send random images to a discord channel.
 
+# NOTICE
+This function is not yet fully implemented or documented yet
+
 # Create the Randomizer application
 * Go to [Discord Application](https://ptb.discord.com/developers/applications)
 * Click New Application
