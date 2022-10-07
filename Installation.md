@@ -297,6 +297,7 @@ These permissions should be set for the bot<br/>
 cd ~/
 git clone https://github.com/UiharuKazari2008/sequenzia-compose
 cd sequenzia-compose
+chmod +x sequenzia
 ```
 or manually download the files:
 1. [Download this projects files](https://github.com/UiharuKazari2008/sequenzia-compose/archive/refs/heads/main.zip) and extract them in a place you will be keeping them. Example: Your Documents folder or your home folder.
@@ -304,7 +305,11 @@ or manually download the files:
 2. Open a terminal (or PowerShell) and go to the directory
 
 # Create Setup Configuration File
-Create the config file in `common/config/user-config.json`
+Edit the config file
+```shell
+# Located in common/config/user-config.json
+./sequenzia config
+```
 ```json
 {
   "Discord_Key": "The framework bots token",
@@ -330,13 +335,21 @@ Replace the values with the values you have copied during the above steps:
 * cookie_secret - Set some random string to salt your cookies
 <b>Remove enable_impersonation if there is not on your localhost or will be accessable externally</b><br/>
 
-**Windows users must update `common/config/user-config.env` to allow polling mode**
+**Windows users must update the environment file to allow polling mode**
+```shell
+# Located in common/config/user-config.env
+./sequenzia env
+```
 ```env
 CHOKIDAR_USEPOLLING=true
 ```
 
 # Initialize the server
-Update `common/config/setup-authware.env`
+```shell
+# Located in common/config/setup-authware.env
+./sequenzia setupaw
+```
+Edit the file
 ```env
 SETUP_TYPE='storage'
 SETUP_SERVERID='991507209546633236'
@@ -347,7 +360,7 @@ SETUP_SERVERID='991507209546633236'
 
 Now startup with only the authentication core and wait for AuthWare to show that it has booted correctly
 ```shell
-docker compose up database mq authware
+./sequenzia start test-core
 ```
 **Once you have successfully setup a server, NEVER run the storage setup against an existing server. All data in the database for that server will be removed**<br/>
 - If you get a error regarding the base image not being available you will need to [compile it for your system architecture](#update-base-image-advanced) if your not using AMD64
@@ -370,9 +383,9 @@ Once you see AuthWare running (looks like above) you can `CTRL+C` to stop.<br/>
 
 ## Start the Server
 ```shell
-docker compose up
+./sequenzia start
 ```
-* Add `-d` to the end to run in the background, but for now don't so you have easy access to logs
+to view logs run `./sequenzia logs
 
 ## Upload your first content
 Upload some files and images to your server to ensure that there the FileWorker can access and upload data via the Framework as well and write data to the database.
@@ -426,10 +439,3 @@ Upload some files and images to your server to ensure that there the FileWorker 
 * Choose a location, like Tripcode
 * Browser for a files and click Upload
 * Now click `Gallery` or `Files` depending on if you uploaded a image or file
-
-# Start in background
-To install a new base image or if you update the base config files (not user-config.json)
-```shell
-docker compose up -d
-docker system prune -f
-```
