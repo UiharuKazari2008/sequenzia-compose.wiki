@@ -13,23 +13,17 @@ Here are a list of actions that are automatically handled by the framework
 # Update
 Update Sequenzia to the latest published version
 ```shell
-git pull &&
-docker compose down &&
-docker compose build --no-cache &&
-docker compose up -d &&
-docker system prune -f
+./sequenzia update
 ```
 
-# Full Rebuild
+# Rebuild
 To install a new base image or if you update the base config files or packages (not user-config.json)
 ```shell
-git pull &&
-docker build --no-cache -t kihara/across-base:latest ./base &&
-docker tag kihara/across-base:latest kihara/across-base:v20 &&
-docker compose down &&
-docker compose build --no-cache &&
-docker compose up -d &&
-docker system prune -f
+./sequenzia fbuild
+```
+To only rebuild a module run where `web` is the name of the module
+```shell
+./sequenzia build web
 ```
 
 # Releasing new version from Prerelease to Production
@@ -345,14 +339,6 @@ Typical Proccess to make a new group: Create New Media Group > Update Channel "m
   - Search Strings are always lowercase
 *  Delete Manual Map `juzo seq library map remove <search string - Spaces Accepted>`
 
-# Enable Telegram Login
-Create a new Telegram Bot and set the OAuth2 callback URL to `<YOUR BASE_URL>/telegram/callback`<br/>
-**/common/config/user-config.json**
-```json
-  "telegram_secret" : "123456:ABCDEFG",
-  "telegram_callback_url" : "https://seq.moe/telegram/callback",
-  "telegram_bot_name" : "sequenzia_authware_bot",
-```
 
 # Enable Weather API for Ambient Displays
 Get a free [Openweathermap API Key](https://home.openweathermap.org/api_keys)
@@ -363,6 +349,9 @@ Get a free [Openweathermap API Key](https://home.openweathermap.org/api_keys)
 # Delayed FileWorker Uploads
 If the FileWorker is onboarding files before they have written to disk, or want to prevent an upload immediately you can prefix the filename with `HOLD-` to prevent any processing<br/>
 <img width="800" src="https://user-images.githubusercontent.com/15165770/178738244-97701c94-5b31-45fe-a21d-c0801033bd3d.png"><br/>
+
+# Priority FileWorker Uploads
+When the standard upload queues are backlogged due to high traffic, you can prepend filenames with `PRIORITY-` to upload the files via the priority MQ. You can also make specific channels priority by adding/creating an array as "priority_channels" in the fileworker global_config JSON in the database
 
 
 # Toggle CDS Passport Checks
