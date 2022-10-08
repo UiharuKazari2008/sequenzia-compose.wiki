@@ -32,7 +32,7 @@ Kickstart is a new feature that will backup all configuration files and the data
 Once completed there will be a new file called "sequenzia-kickstart-XXXX-XX-XX_XX-XX-XX.tar.bz2"
 
 # Import Kickstart
-1. Install the server like a normal (omitting all testing and discord configuration)
+1. Follow the "Prerequisites" and "Download the Compose Scripts" on the new host 
 2. Place the kickstart .tar.bz2 file in the sequenzia-compose folder
 3. Run the import command - `./sequenzia import`
 4. Once completed, start the server and verify - `./sequenzia start && ./sequenzia logs`
