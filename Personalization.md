@@ -1,16 +1,6 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
 
-# Login Logo
-<img src="https://user-images.githubusercontent.com/15165770/177031562-aa499709-93ed-49b4-af83-29d55a53071e.png" width="512" />
-
-To replace the login logo that appears next to the login options<br/>
-
-**/common/config/user-config.json**
-```json
-  "login_logo_background": "https://cdn.discordapp.com/attachments/827315100998172693/895151683473113088/juzo1.png"
-```
-
 # Login Backgrounds
 **/common/config/user-config.json**
 ```json
@@ -51,17 +41,12 @@ To set custom images for server icons, create a new item in `server_avatar_overi
   }
 ```
 
-# Set Administrator Information
+# Set Site Information
 **/common/config/user-config.json**
 ```json
   "site_name": "Sequenzia",
   "company_name": "Academy City Research",
-  "company_email": "sequenzia@acr.moe",
-  "support_lines" : [
-    "Discord: Yukimi Kazari#6650",
-    "Telegram: @YukimiKazari",
-    "Twitter: @YukimiKazari"
-  ]
+  "company_email": "sequenzia@acr.moe"
 ```
 
 # Set Mascot Image and Advanced Customizations
@@ -79,6 +64,5 @@ The site mascot is by default is Aak and can be changed by adding a PNG to `/seq
 The image will be injected during the build process of the web service.
 
 ```shell
-docker compose build --no-cache web
-docker compose down && docker compose up
+./sequenzia build web
 ```
