@@ -66,3 +66,4 @@ The image will be injected during the build process of the web service.
 ```shell
 ./sequenzia build web
 ```
+**NOTE: Any changes will NOT trigger a "Application Update" and changes will not be loaded on client unless they use "Reinstall Kernel", Make your changes before you go public...**
