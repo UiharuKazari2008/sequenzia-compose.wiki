@@ -52,4 +52,4 @@ juzo SITE-B status enable #dashboard
 You can configure `Discord_Insights_Custom_Image_URL` in `user-config.json` to set a custom footer image for this site
 
 # Multiple FileWorkers
-Other FileWorkers on the same site can be configured by using the main instances SQL server and the new sites MQ.
+Other FileWorkers on the same site can be configured by using the main instances SQL server and the new sites MQ. Refer to `External MQ or SQL Database` for configuration.
