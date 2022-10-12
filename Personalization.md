@@ -14,6 +14,38 @@ You can set users badges design in the user info card via "user_card_membership"
       "text": "Member"
     },
     {
+      "role": "read_nsfw",
+      "text": "Approved"
+    },
+    {
+      "role": "trusted",
+      "text": "Trusted",
+      "icon": "shield-check",
+      "color": "white",
+      "background": "#7803d6"
+    },
+    {
+      "role": "file_manage",
+      "text": "Moderator",
+      "icon": "message-check",
+      "color": "white",
+      "background": "#00bad6"
+    },
+    {
+      "role": "file_manage",
+      "text": "Moderator",
+      "icon": "message-check",
+      "color": "white",
+      "background": "#00bad6"
+    },
+    {
+      "role": "photo_manage",
+      "text": "Moderator",
+      "icon": "message-check",
+      "color": "white",
+      "background": "#00bad6"
+    },
+    {
       "role": "booster",
       "text": "Subscriber",
       "icon": "rhombus",
@@ -25,7 +57,7 @@ You can set users badges design in the user info card via "user_card_membership"
       "text": "Manager",
       "icon": "toolbox",
       "color": "white",
-      "background": "red"
+      "background": "#be1800"
     }
   ]
 ```
