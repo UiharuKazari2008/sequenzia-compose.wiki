@@ -10,6 +10,7 @@ Start Sequenzia with External Access:
 ./sequenzia mode external
 ./sequenzia start
 ```
+- If you want to enable a SMB share you can use `./sequenzia mode "external samba"` (Not available for Windows users)
 Ports:
 * 3306 (MySQL)
 * 5672 (MQ)
