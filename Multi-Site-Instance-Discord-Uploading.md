@@ -40,7 +40,7 @@ WAIT_HOSTS='hostname:3306, mq.backend.acr:5672'
   "Discord_Upload_Only": true
 ```
 # Start Uploader
-Start Kanmi as Core + FileWorker:
+Set operator mode and start:
 ```shell
 ./sequenzia mode uploader
 ./sequenzia start
@@ -55,4 +55,4 @@ juzo SITE-B status enable #dashboard
 You can configure `Discord_Insights_Custom_Image_URL` in `user-config.json` to set a custom footer image for this site
 
 # Multiple FileWorkers
-Other FileWorkers on the same site can be configured by using the main instances SQL server and the new sites MQ. Refer to `External MQ or SQL Database` for configuration.
+Other FileWorkers on the same site can be configured by using the main instances SQL server and the new sites MQ. Refer to `External FileWorkers` for configuration.
