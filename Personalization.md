@@ -1,6 +1,42 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
 
+
+# User Card Badge
+<img width="522" alt="Screen Shot 2022-10-12 at 00 24 51" src="https://user-images.githubusercontent.com/15165770/195249795-a181e83b-7827-4cca-bd31-9da1f3412290.png"></img>
+
+You can set users badges design in the user info card via "user_card_membership"<br/>
+**Roles should be placed in the order of lowest permission first, Example: User, Manager, Admin**
+```json
+  "user_card_membership": [
+    {
+      "role": "user",
+      "text": "Member"
+    },
+    {
+      "role": "booster",
+      "text": "Subscriber",
+      "icon": "rhombus",
+      "color": "black",
+      "background": "gold"
+    },
+    {
+      "role": "admin",
+      "text": "Manager",
+      "icon": "toolbox",
+      "color": "white",
+      "background": "red"
+    }
+  ]
+```
+* role: Named Permission, System Roles can be used
+* text: Text that will be displayed
+* icon: Favicon 6.1 Pro Icon CSS Class Name, Should NOT start with `fa-`
+  - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
+* color: CSS Color value for text and icon
+* background: CSS Color, Gradient, or URL
+
+
 # Login Backgrounds
 **/common/config/user-config.json**
 ```json
