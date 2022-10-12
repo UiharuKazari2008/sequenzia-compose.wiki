@@ -1,6 +1,10 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
-
+Note all updated require a rebuild of the web server:<br/>
+```shell
+./sequenzia build web
+```
+**NOTE: Any changes will NOT trigger a "Application Update" and changes will not be loaded on client unless they use "Reinstall Kernel", Make your changes before you go public...**
 
 # User Card Badge
 <img width="522" alt="Screen Shot 2022-10-12 at 00 24 51" src="https://user-images.githubusercontent.com/15165770/195249795-a181e83b-7827-4cca-bd31-9da1f3412290.png"></img>
@@ -23,13 +27,6 @@ You can set users badges design in the user info card via "user_card_membership"
       "icon": "shield-check",
       "color": "white",
       "background": "#7803d6"
-    },
-    {
-      "role": "file_manage",
-      "text": "Moderator",
-      "icon": "message-check",
-      "color": "white",
-      "background": "#00bad6"
     },
     {
       "role": "file_manage",
@@ -67,7 +64,6 @@ You can set users badges design in the user info card via "user_card_membership"
   - [Favicon Icons Names can be found here](https://fontawesome.com/search?s=solid)
 * color: CSS Color value for text and icon
 * background: CSS Color, Gradient, or URL
-
 
 # Login Backgrounds
 **/common/config/user-config.json**
@@ -130,8 +126,3 @@ You can replace any assets on the web server by placing them in the `/sequenzia-
 
 The site mascot is by default is Aak and can be changed by adding a PNG to `/sequenzia-web/public/static/img/aak.png`<br/>
 The image will be injected during the build process of the web service.
-
-```shell
-./sequenzia build web
-```
-**NOTE: Any changes will NOT trigger a "Application Update" and changes will not be loaded on client unless they use "Reinstall Kernel", Make your changes before you go public...**
