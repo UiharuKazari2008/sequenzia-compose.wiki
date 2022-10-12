@@ -51,3 +51,5 @@ juzo SITE-B status enable #dashboard
 <img width="495" alt="Screen Shot 2022-10-12 at 01 41 08" src="https://user-images.githubusercontent.com/15165770/195259362-1df14da6-4927-4d57-b88c-b94d1946355a.png"></img><br/>
 You can configure `Discord_Insights_Custom_Image_URL` in `user-config.json` to set a custom footer image for this site
 
+# Multiple FileWorkers
+Other FileWorkers on the same site can be configured by using the main instances SQL server and the new sites MQ.
