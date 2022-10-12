@@ -70,7 +70,11 @@ mysqldump --lock-tables=false --single-transaction=true --no-data -u 'backupUser
 * Download the base_v20.sql and compare to Git version in IntelliJ
 * Remove All Views and replicate the initialization lines from the last base SQL file.
 * Check for any new columns or major updates that need to be placed in the compliance file
-
+* Do not blindly just pull the structure and commit it, check it
+* Ensure all CSS and JS files are compiled
+```shell
+./sequenzia fbuild && ./sequenzia publish
+```
 
 
 # Enable Insights Display
