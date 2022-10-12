@@ -25,10 +25,10 @@ You also need to update the OAuth2 Redirects
 ![image](https://user-images.githubusercontent.com/15165770/176834233-029ede60-509d-4ea4-9e11-69be7a1d3f61.png)
 
 # Update
+**If you are using a reverse proxy externally, run `./sequenzia mode "default"`**<br/>
 ```shell
 ./sequenzia stop
 ./sequenzia start
 ```
-**If you are using a reverse proxy externally, use `./sequenzia start noproxy` for now on**<br/>
 
 You should now be able to access the host and login correctly
