@@ -9,9 +9,9 @@ You will need to start your main server with external access enabled. **This wil
 
 Start Sequenzia with External Access:
 ```shell
-./sequenzia start external
+./sequenzia mode external
+./sequenzia start
 ```
-**You must add `external` to the end of all Start, Stop, Reset, Restart commands, Later versions will save your last operation mode.**<br/>
 Ports:
 * 3306 (MySQL)
 * 5672 (MQ)
@@ -42,7 +42,8 @@ WAIT_HOSTS='hostname:3306, mq.backend.acr:5672'
 # Start Uploader
 Start Kanmi as Core + FileWorker:
 ```shell
-./sequenzia start uploader
+./sequenzia mode uploader
+./sequenzia start
 ```
 
 # Enable Insights
