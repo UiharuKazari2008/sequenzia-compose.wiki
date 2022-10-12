@@ -34,7 +34,9 @@ WAIT_HOSTS='hostname:3306, mq.backend.acr:5672'
 ```
 3. Modify the user configuration in `common/config/user-config.json`
   - **The following MUST be added otherwise the systems will fight with each other!**
+  - Home guild should match your main instance
 ```json
+  "DiscordHomeGuild": "991736826568134797",
   "Discord_Upload_Only": true
 ```
 # Start Uploader
