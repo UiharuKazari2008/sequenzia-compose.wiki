@@ -228,7 +228,6 @@ These permissions should be set for the bot<br/>
     * Copy the Client ID and Click `Reset Secret` and Copy the Client Secret to a notepad   
     * Add Redirect
       - http://localhost:3000/discord/callback
-      - http://localhost/discord/callback
       - https://localhost/discord/callback
       - For external access, you will need to read the section at the end of the readme
     * Save
@@ -362,7 +361,7 @@ SETUP_SERVERID='991507209546633236'
 
 Now startup with only the authentication core and wait for AuthWare to show that it has booted correctly
 ```shell
-./sequenzia start test-core
+./sequenzia test-core
 ```
 **Once you have successfully setup a server, NEVER run the storage setup against an existing server. All data in the database for that server will be removed**<br/>
 - If you get a error regarding the base image not being available you will need to [compile it for your system architecture](#update-base-image-advanced) if your not using AMD64
@@ -414,7 +413,7 @@ Upload some files and images to your server to ensure that there the FileWorker 
 </details>
 
 # Login to Sequenzia
-<img width="1059" src="https://user-images.githubusercontent.com/15165770/176505535-0face370-64d6-4adc-b230-75bd129b9b0e.png" >
+<img width="1059" alt="Screen Shot 2022-10-12 at 15 43 03" src="https://user-images.githubusercontent.com/15165770/195433703-1dfc4a5f-3550-4286-b998-ec9f92639aff.png">
 
 * In a browser go to [http://localhost:3000](http://localhost:3000)
 * Click `Login with Discord`
@@ -423,18 +422,19 @@ Upload some files and images to your server to ensure that there the FileWorker 
 
 <img width="1059" src="https://user-images.githubusercontent.com/15165770/176509684-3f00ddc8-719b-48d3-ad0e-c015c7a8b0c1.png" >
 
+* `Application not ready` will be show due to the service worker not being ready, You will need a proper certificate to use offline file access and client side file compilation.
+  - If you see `Application not secure` until you are connecting over HTTPS
 * You should see the home page with a image in the background
   - If you don't see a image make sure you have uploaded something
   - If you have uploaded content make sure that it actually was uploaded
   - If all else failed repair the database with `juzo jfs repair all` in `#console` channel
 * Click the `Latest Media` icon in the quick access bar
 
-<img width="1059" src="https://user-images.githubusercontent.com/15165770/176510260-ae161bad-5aef-4e7b-a2c8-619efa41e9d5.png" >
+<img width="1059" alt="Screen Shot 2022-10-12 at 15 45 24" src="https://user-images.githubusercontent.com/15165770/195434188-18f3fdb3-273a-4d0c-9ed8-99180e97aa48.png">
 
 * You should now be able to see the content you uploaded, any files you can check with `Files` button
-
-<img width="1059" src="https://user-images.githubusercontent.com/15165770/176510591-c0dd6320-eca8-44ec-bb99-fbcb20763b07.png" ><br/>
-<img width="1059" src="https://user-images.githubusercontent.com/15165770/176510655-07641e9a-f039-4c55-9b46-20ccb2ca3e3a.png" >
+<img width="1059" alt="Screen Shot 2022-10-12 at 16 01 34" src="https://user-images.githubusercontent.com/15165770/195436687-ebd8ae96-2883-494d-81b5-6d3654f48ea1.png">
+<img width="1059" alt="Screen Shot 2022-10-12 at 16 02 40" src="https://user-images.githubusercontent.com/15165770/195436876-08988c55-0ac6-48e8-bae6-cc04e6397ed4.png">
 
 ## Upload to Sequenzia via Web
 * Open the menu by clicking your profile icon
