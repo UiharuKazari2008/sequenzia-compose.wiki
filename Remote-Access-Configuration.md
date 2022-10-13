@@ -37,6 +37,7 @@ You also need to update the OAuth2 Redirects
 # Update
 **If you are using a reverse proxy externally, run `./sequenzia mode "default"`**<br/>
 ```shell
+./sequenzia build
 ./sequenzia start
 ```
 
