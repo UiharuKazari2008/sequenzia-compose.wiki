@@ -66,7 +66,7 @@ WAIT_HOSTS='hostname:3306, mq.backend.acr:5672'
 ```
 ```shell
 CONNECTION_NAME="KanmiBackend"
-ENABLED="false"
+ENABLED="true"
 
 REMOTE_HOST="MAIN_SITE_IP"
 REMOTE_PORT="65200"
