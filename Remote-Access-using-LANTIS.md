@@ -108,4 +108,6 @@ Once started you should see a `Linked!` and a `Accepted publickey for root from 
 ```shell
 ./sequenzia certs request
 ```
-Once completed you will have trusted certificates
+Once completed you will have trusted certificates<br/>
+
+You will need to renew your certificates every 90 days using `./sequenzia certs renew`, try to run this command outside of the hours users may be online. It will momentarily restart the server.
