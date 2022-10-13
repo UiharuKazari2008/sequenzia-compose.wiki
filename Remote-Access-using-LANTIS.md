@@ -92,7 +92,7 @@ You also need to update the OAuth2 Redirects
 # Update and Start
 Set the operator mode (append any extra modes), and restart the server
 ```shell
-./sequenzia mode "default proxy router"
+./sequenzia mode append router
 ./sequenzia build
 ./sequenzia start
 ./sequenzia logs lantis-router
