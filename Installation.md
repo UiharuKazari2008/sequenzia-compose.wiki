@@ -450,3 +450,6 @@ Upload some files and images to your server to ensure that there the FileWorker 
 * Click `Login with Discord`
   - If you want to bypass authentication use `https://localhost/discord/impersonate/YOUR_USER_ID`
 * Login with your Discord Account
+
+## Accessing from the Internet
+Read `Remote Access using LANTIS` for a simple and secure way to share access or if you have your own setup use `Remote Access Configuration` for just the required information
