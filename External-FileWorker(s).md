@@ -7,10 +7,10 @@ You will need to start your main server with external access enabled. **This wil
 
 Start Sequenzia with External Access:
 ```shell
-./sequenzia mode external
+./sequenzia mode append external
 ./sequenzia start
 ```
-- If you want to enable a SMB share you can use `./sequenzia mode "external samba"` (Not available for Windows users)
+- If you want to enable a SMB share you can use `./sequenzia mode append "external samba"` (Not available for Windows users)
 Ports:
 * 3306 (MySQL)
 * 5672 (MQ)
