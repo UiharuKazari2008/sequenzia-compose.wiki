@@ -22,11 +22,14 @@ You can use LANTIS to access the database remotely. The above setup does not app
 Start Sequenzia with External Access:
 ```shell
 ./sequenzia mode append router
+./sequenzia router keygen-setup
+./sequenzia start
 ```
 ```env
 LANTIS_ENABLED='false'
 ```
-Open port `65200` on your main host firewall and or port forward so that your new site can access it.
+* Copy the `common/config/keys/setup.key` and `common/config/keys/setup.key.pub` to your new site servers keys folder
+* Open port `65200` on your main host firewall and or port forward so that your new site can access it.
 
 
 # Configure the Site
