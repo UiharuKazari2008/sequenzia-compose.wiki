@@ -17,7 +17,7 @@ You can start, stop, or restart the services using:
 ./sequenzia start
 ./sequenzia stop
 ./sequenzia restart
-./sequenzia reinit
+./sequenzia reset
 ```
 'reinit' is the same as stop start as it brings everything down and restarts
 ### Specific operation modes
