@@ -75,8 +75,10 @@ DROPPED_REMOTE_COMMANDS=""
 ```
 ```env
 EXTERNAL_FQDN="DOMAIN_NAME_OR_IP"
+CERT_EMAIL='SET_EMAIL_HERE@gmail.com'
 ```
 * If you are not using the internal proxy server you can skip this step
+* Set your email address to request certificates from Certbot
 
 # Discord Redirects
 You also need to update the OAuth2 Redirects
@@ -87,11 +89,12 @@ You also need to update the OAuth2 Redirects
 * Paste the new URL inside the textbox
   - Same as the base_url and must end with `/discord/callback`
 
-# Update
+# Update and Start
 Set the operator mode (append any extra modes), and restart the server
 ```shell
 ./sequenzia mode "default proxy router"
 ./sequenzia build
+./sequenzia start
 ./sequenzia logs lantis-router
 ```
 Once started you should see a `Linked!` and a `Accepted publickey for root from 127.0.0.1`, If you have a connection looping and not connecting then you may want to verify the following:
@@ -100,3 +103,9 @@ Once started you should see a `Linked!` and a `Accepted publickey for root from 
 * Did you put the public key in the correct place?
 
 <img width="985" alt="Screen Shot 2022-10-13 at 03 50 17" src="https://user-images.githubusercontent.com/15165770/195535351-db065e45-f9bf-45d7-a396-f5508d3df843.png">
+
+# Trusted Certificates (Certbot)
+```shell
+./sequenzia certs request
+```
+Once completed you will have trusted certificates
