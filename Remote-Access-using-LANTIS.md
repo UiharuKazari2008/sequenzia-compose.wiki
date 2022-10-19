@@ -177,4 +177,5 @@ Once completed you will have trusted certificates<br/>
 You will need to renew your certificates every 90 days by running the same command, try to run this command outside of the hours users may be online. It will momentarily restart the server.
 
 You should now be able to login and access your server via its domain name with encryption!
-<img width="1722" alt="Screen Shot 2022-10-18 at 21 22 16" src="https://user-images.githubusercontent.com/15165770/196575131-77d7414f-0dbb-476a-89c9-dac57c0d54d6.png">
+
+<img width="1727" alt="Screen Shot 2022-10-18 at 21 42 21" src="https://user-images.githubusercontent.com/15165770/196577377-cd7289ef-6719-48ed-9ed9-ed3e1f8d0fa8.png">
