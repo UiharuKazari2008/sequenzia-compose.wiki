@@ -178,4 +178,4 @@ You will need to renew your certificates every 90 days by running the same comma
 
 You should now be able to login and access your server via its domain name with encryption!
 
-<img width="1727" alt="Screen Shot 2022-10-18 at 21 42 21" src="https://user-images.githubusercontent.com/15165770/196577377-cd7289ef-6719-48ed-9ed9-ed3e1f8d0fa8.png">
+<img width="1718" alt="Screen Shot 2022-10-18 at 21 52 17" src="https://user-images.githubusercontent.com/15165770/196578602-1727a0af-44bd-4fd9-80b5-5694d785633e.png">
