@@ -14,8 +14,7 @@ You can set users badges design in the user info card via "user_card_membership"
 ```json
   "user_card_membership": [
     {
-      "role": "user",
-      "text": "Member"
+      "role": "user"
     },
     {
       "role": "read_nsfw",
@@ -58,6 +57,7 @@ You can set users badges design in the user info card via "user_card_membership"
     }
   ]
 ```
+You only need to add the named permission, default is to inherit values from roles in discord
 * role: Named Permission, System Roles can be used
 * text: Text that will be displayed
 * icon: Favicon 6.1 Pro Icon CSS Class Name, Should NOT start with `fa-`
@@ -122,7 +122,7 @@ _In the navigator the image will be fit within the page height and bottom left a
 
 _In the menu the image will be have a max width and of top left aligned with hidden overflow_<br/>
 
-You can replace any assets on the web server by placing them in the `/sequenzia-web/public/` and they will be replaced at build time<br/>
+You can replace any assets on the web server by placing them in the `/sequenzia-web/custom/static/` and they will be replaced at build time<br/>
 
-The site mascot is by default is Aak and can be changed by adding a PNG to `/sequenzia-web/public/static/img/aak.png`<br/>
+The site mascot is by default is Aak and can be changed by adding a PNG to `/sequenzia-web/custom/static/img/aak.png`<br/>
 The image will be injected during the build process of the web service.
