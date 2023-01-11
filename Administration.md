@@ -414,6 +414,19 @@ By default any file stream requests (legacy server-assisted file recompilation) 
   "bypass_cds_check": true
 ```
 
+# LANTIS Router Commands
+You can manage the internal EasyLink Router from the sequenzia command<br/>
+* start - Start all connections
+* stop - Drop all connections
+* keygen-master - Generate a new login and transport key
+* keygen-setup - Generate a new setup key for initial config
+* pubkeys - Display the current public keys
+* new - Create a new connection config file
+* remove - Delete a connections config files
+* config - Edit the connections config files
+
+When updating setup keys you will need to install them on your hosts manually, master keys are exchanged automatically on login
+
 # External CORS Proxy
 Sequenzia uses client-side dynamic file re-compilation to provide large files. Large files are broken into many parts and must be downloaded from discord, sadly discord does not allow cross origin requests... So sequenzia has an endpoint to proxy these requests. If you want to place this endpoint on the edge of your front end proxy this will massively improve download speed and times.
 
