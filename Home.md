@@ -1,5 +1,5 @@
-# Welcome to the Sequenzia Administrator Wiki
-<img width="500" src="https://user-images.githubusercontent.com/15165770/195559492-d90b80ea-2554-4451-99ae-7c5ad2906d5f.png">
+<img src="https://user-images.githubusercontent.com/15165770/211883603-5ef8d08d-d403-488b-a6f7-becf864c3ac4.png" width="1024" /><br/>
+## Welcome to the Sequenzia Administrator Wiki
 
 Currently Included Services:
 * Discord JuneFS Filesystem and Framework Core (Kanmi)
