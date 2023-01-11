@@ -9,7 +9,7 @@ Currently Included Services:
 * Nginx Reverse Proxy
 * Watchdog
 * IntelliDex II
-* Mugino IDEX+ (MITS Client)
+* Mugino IDEX+ (ML\MIITS Client)
 
 Child Projects:<br/>
 <img width="500" src="https://user-images.githubusercontent.com/15165770/211075998-eef8e302-768c-4a78-8de3-fc287bade11d.png"><br/>
