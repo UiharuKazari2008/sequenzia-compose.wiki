@@ -20,18 +20,28 @@ You can start, stop, or restart the services using:
 ./sequenzia reset
 ```
 'reinit' is the same as stop start as it brings everything down and restarts
+
+## Operator Modes
+You can set the operator mode to control what subset of features and services are enabled
+```shell
+./sequenzia mode
+```
+If you do not specify a option it will print the current mode, Use `append` to add new modes otherwise the mode name will overwrite the current mode.<br/>
+
+
 ### Specific operation modes
 You can use shorthand options to start specific configurations `./sequenzia start <name>`:
-* test-core - Only Database, MQ, AuthWare, and Framework inline for setup and testing
-* test - All Elements but inline for testing
 * core - Only Database, MQ, AuthWare, and Framework
-* core-external - Same as core but opens exposes database and mq ports
-* external - Default with exposed ports
+* external - Expose the Datebase and MQ ports to host OS
 * uploader - Only Framework and FileWorker
   - Please refer to "Multiple Uploaders" page for usage of this mode
+* manager - NoVNC web desktop to access the internal network
+* proxy - LANTIS FireStore Express (Nginx Frontend Proxy - Required for remote access and SSL)
+* router - LANTIS EasyLink Router (Required for protected remote access)
 * samba - Adds a Samba File Server to the Upload directorys
-* noproxy - Do not add the local HTTPS Nginx Proxy Server
-"test" and "test-core" are only available for start and "noproxy" is not needed for stop
+* cms-* - Content Management Systems such as Twitter, Pixiv, RSS, Danbooru Import, Web Parser, etc.
+  - Please refer to "CMS Setup" page for usage of this mode
+
 ## Update
 Update Sequenzia to the latest published version
 ```shell
