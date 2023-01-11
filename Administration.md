@@ -47,6 +47,11 @@ Update Sequenzia to the latest published version
 ```shell
 ./sequenzia update
 ```
+To access the latest pre-release you can use (Expect bugs) 
+```shell
+./sequenzia prerelease
+```
+
 ## Logs
 ```shell
 ./sequenzia logs
