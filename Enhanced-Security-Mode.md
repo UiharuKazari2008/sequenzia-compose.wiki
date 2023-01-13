@@ -77,6 +77,13 @@ This option will allow users to authenticate via a VPN
   "esm_geo_allow_vpn": true
 ```
 
+### Disable CloudFlare WARP
+This option will disable users from connecting via CloudFlare WARP (or Apple's Limit IP Address Tracking). This is allowed by default because WARP provides a round about location that can still be used to block counties while not providing exact long lat.<br/>
+**It should also not be expect that most end users will have a idea of how to disable this on iOS or will remember to do so.**
+```json
+  "esm_geo_disable_warp": true
+```
+
 ### Allow Hosting
 This option will allow authentication via IP Address space that is identified as a "hosting provider" or cloud service, This can help to prevent crawling
 ```json
