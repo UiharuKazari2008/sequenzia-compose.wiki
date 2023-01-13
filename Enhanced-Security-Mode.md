@@ -3,6 +3,22 @@ Enhanced Security Mode (ESM) allows you to protect your Sequenzia instance and g
 ## Enable ESM
 ESM is enabled by default as of Sequenzia v20.2, new installations may have it disabled per the installation instructions. To enable ESM remove the `disable_esm` line from your config.json
 
+## What triggers a ESM Failure
+There are hard faults and soft faults, hard faults will stop a login while soft faults will require a session to re-authenticate (silently or require login if that fails or has expired)<br/>
+**Hard Faults**
+* No Geo Location Infomation
+  * VPN Address
+  * Hosted Address Space
+  * Blocked ASN
+  * Blocked Counties
+* No User Agent or Blocked User Agent
+* Unrecognized Browser
+* IP Address Jumping (Disabled by default)
+
+**Soft Faults**
+* ESM Key Failure
+* IP Address Changes
+
 ## ESM Configuration
 Use the following options to disable or filter user authentication. Be default all protections are enabled and you must disable them if needed.
 
