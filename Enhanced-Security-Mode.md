@@ -1,12 +1,13 @@
-Enhanced Security Mode (ESM) allows you to protect your Sequenzia instance and gain insights into the authentication activity of end users.
+Enhanced Security Mode (ESM) allows you to protect your Sequenzia instance and gain insights into the authentication activity of end users. ESM is not designed to be a full mitigation system nor will it be able to do that, It's designed to mainly stop the main majority of dumb user things like VPNs and Key sharing.
 
 ## Enable ESM
 ESM is enabled by default as of Sequenzia v20.2, new installations may have it disabled per the installation instructions. To enable ESM remove the `disable_esm` line from your config.json
 
 ## What triggers a ESM Failure
 There are hard faults and soft faults, hard faults will stop a login while soft faults will require a session to re-authenticate (silently or require login if that fails or has expired)<br/>
+
 **Hard Faults**
-* No Geo Location Infomation
+* No Geo Location Information
   * VPN Address
   * Hosted Address Space
   * Blocked ASN
