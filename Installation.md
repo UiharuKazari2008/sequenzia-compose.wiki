@@ -324,7 +324,8 @@ Edit the config file
   "use_secure_cookie": false,
   "site_name": "Sequenzia",
   "company_name": "Academy City Research",
-  "company_email": "sequenzia@example.com"
+  "company_email": "sequenzia@example.com",
+  "disable_esm": true
 }
 ```
 Replace the values with the values you have copied during the above steps:
