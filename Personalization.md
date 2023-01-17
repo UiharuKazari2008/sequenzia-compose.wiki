@@ -103,12 +103,16 @@ This is displayed at the bottom of login options to give someone the option to j
   "hide_server_list": false,
   "hide_server_usage": false,
   "square_server_icons_about": true,
-  "square_server_icons_sidebar": false
+  "square_server_icons_sidebar": false,
+  "square_user_icons_card": true,
+  "square_user_icons_menu": false
 ```
 * Hide Server List Completely
 * Hide Server Usage Info
 * Show Server icons as square (Sidebar/Footer)
 * Show Server icons as square (About Dialog)
+* Show User icons as square (User Cards)
+* Show User icons as square (Menus and Toolbars)
 
 # Custom Server Images
 To set custom images for server icons, create a new item in `server_avatar_overides` with the server ID as the key and the URL to the image as the value. These can be useful if your don't want the server images to be public or you want to provide an alternative image. At this time the images only apply to Podcast cover images<br/>
