@@ -130,6 +130,13 @@ To set custom images for server icons, create a new item in `server_avatar_overi
   "company_email": "sequenzia@acr.moe",
   "dmca_email": "report-sequenzia@acr.moe"
 ```
+# Site Logo
+You can set your sites logo with `/sequenzia-web/custom/img/sequenzia-logo-nav.png` for full width and `/sequenzia-web/custom/img/sequenzia-logo-mini-2.png` for quarter width (Abriviation)<br/>
+<img width="1024" src="https://user-images.githubusercontent.com/15165770/213001722-9678cf81-b3f1-40b6-a050-a123c3543390.png">
+<img width="256" src="https://user-images.githubusercontent.com/15165770/213004474-d52c3346-eb1e-44ad-94ed-c69d6e2b027b.png">
+* Red: Text Baseline, any text overhang should be bellow this line
+* Blue: Required padding
+* Green: Accent mark, The orange dot that is typically used on most instances
 
 # Set Mascot Image and Advanced Customizations
 <img width="1024" src="https://user-images.githubusercontent.com/15165770/177055095-a5b1b211-b79b-455c-aac1-0b59b322029a.png">
