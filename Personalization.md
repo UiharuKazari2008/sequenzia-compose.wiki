@@ -94,7 +94,7 @@ This is displayed at the bottom of login options to give someone the option to j
 ```
 
 # Custom Server Images
-To set custom images for server icons, create a new item in `server_avatar_overides` with the server ID as the key and the URL to the image as the value. These can be useful if your don't want the server images to be public or you want to provide an alternative image<br/>
+To set custom images for server icons, create a new item in `server_avatar_overides` with the server ID as the key and the URL to the image as the value. These can be useful if your don't want the server images to be public or you want to provide an alternative image. At this time the images only apply to Podcast cover images<br/>
 
 <img src="https://user-images.githubusercontent.com/15165770/177031894-93afb0c4-7e15-4081-90d9-09884a4df83a.png" width="512" />
 
@@ -110,7 +110,8 @@ To set custom images for server icons, create a new item in `server_avatar_overi
 ```json
   "site_name": "Sequenzia",
   "company_name": "Academy City Research",
-  "company_email": "sequenzia@acr.moe"
+  "company_email": "sequenzia@acr.moe",
+  "dmca_email": "report-sequenzia@acr.moe"
 ```
 
 # Set Mascot Image and Advanced Customizations
