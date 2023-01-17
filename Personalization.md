@@ -138,7 +138,7 @@ You can set your sites logo with `/sequenzia-web/custom/img/sequenzia-logo-nav.p
 * Blue: Required padding
 * Green: Accent mark, The orange dot that is typically used on most instances
 
-# Set Mascot Image and Advanced Customizations
+# Site Mascot Image
 <img width="1024" src="https://user-images.githubusercontent.com/15165770/177055095-a5b1b211-b79b-455c-aac1-0b59b322029a.png">
 
 _In the navigator the image will be fit within the page height and bottom left aligned_<br/>
@@ -151,3 +151,9 @@ You can replace any assets on the web server by placing them in the `/sequenzia-
 
 The site mascot is by default is Aak and can be changed by adding a PNG to `/sequenzia-web/custom/img/aak.png`<br/>
 The image will be injected during the build process of the web service.
+
+# Default Splash Images
+All are placed in `/sequenzia-web/custom/img/`. The JuneOS slash will be set at the users banner (if set) and the Kongou Media splash will be the current active series that a user is watching.
+* JuneOS - `bootlogo-inner.jpeg`
+* Kongou - `kms-background.jpeg`
+* Kongou Mascot Overlay - `kongou-group.png`
