@@ -93,6 +93,23 @@ This is displayed at the bottom of login options to give someone the option to j
   "discord_join_link": "https://konpeki.gay",
 ```
 
+# Login Banner
+```json
+  "system_banner": "This instance is for development only and is setup for access with Azure/KONPEKI accounts. Please go to the production domain!",
+```
+
+# Customize Server Infomation
+```json
+  "hide_server_list": false,
+  "hide_server_usage": false,
+  "square_server_icons_about": true,
+  "square_server_icons_sidebar": false
+```
+* Hide Server List Completely
+* Hide Server Usage Info
+* Show Server icons as square (Sidebar/Footer)
+* Show Server icons as square (About Dialog)
+
 # Custom Server Images
 To set custom images for server icons, create a new item in `server_avatar_overides` with the server ID as the key and the URL to the image as the value. These can be useful if your don't want the server images to be public or you want to provide an alternative image. At this time the images only apply to Podcast cover images<br/>
 
