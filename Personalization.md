@@ -161,3 +161,11 @@ All are placed in `/sequenzia-web/custom/img/`. The JuneOS slash will be set at 
 * JuneOS - `bootlogo-inner.jpeg`
 * Kongou - `kms-background.jpeg`
 * Kongou Mascot Overlay - `kongou-group.png`
+
+# Custom CSS Modifications
+You can inject your own modifications into the following files:
+* `/sequenzia-web/custom/css/instance-custom.css` (JuneOS/JulyOS)
+* `/sequenzia-web/custom/css/instance-lite.css` (Legacy/Lite Mode)
+* `/sequenzia-web/custom/css/instance-login.css` (Classic Login)
+* `/sequenzia-web/custom/css/instance-login-new.css` (Current Login)
+* `/sequenzia-web/custom/css/instance-ambient.css` (ADS/DWS Generated)
