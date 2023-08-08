@@ -1,7 +1,10 @@
 <img src="https://user-images.githubusercontent.com/15165770/176505424-2e88c783-7294-48d9-bb0d-ce8da8ae0302.png" width="320" /><br/>
 
 # READ THE INSTRUCTIONS FULLY
-I will not provide any support if you gloss over sections that specifically tell you how to do something
+I will not provide any support if you gloss over sections that specifically tell you how to do something.
+
+# THIS IS NOT FOR PRODUCTION
+If you plan to run this seriously and care about your data, it's recommended that you pull your database and migrate to a full bare metal installation. There is no inherent issues with using a AIO install but this was designed to be a quick and easy "i want to test and see if i want to use this" type of install.
 
 # Prerequisites
 - Docker and Docker Compose Plugin ([Ubuntu](https://docs.docker.com/engine/install/ubuntu/), [Mac](https://docs.docker.com/desktop/mac/install/), [Windows](https://docs.docker.com/desktop/windows/install/))
